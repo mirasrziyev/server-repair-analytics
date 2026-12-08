@@ -1,0 +1,11 @@
+status_raw,status_clean
+waiting,WAITING
+waiting parts,WAITING
+waiting on parts,WAITING
+backorder,WAITING
+back order,WAITING
+ordered,WAITING
+received,RECEIVED
+rcvd,RECEIVED
+recieved,RECEIVED
+closed,RECEIVED

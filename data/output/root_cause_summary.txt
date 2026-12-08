@@ -1,0 +1,36 @@
+TAT ROOT CAUSE SUMMARY (simulated data)
+Periods by ship date: Baseline (Jan to May) vs Recent (Sep to Nov)
+
+Average TAT        12.1 ->  19.5 days  (+7.4, +61%)
+Median TAT         11.4 ->  17.0 days
+SLA compliance      73% ->   32%  (target: shipped within 14 days)
+Receipts per week  76.3 ->  76.5  (+0%: volume is not the main cause)
+Time in process     4.3 ->   4.3 days per unit (work + test run time; flat, so it is not technician speed)
+Idle share of TAT   64% ->   78%
+NFF rate            16% ->   15%;  first-pass yield 94% -> 93%
+
+TAT bridge (average days per shipped unit):
+  Queue before Test                 1.79 ->   5.92    +4.13  (56% of increase)
+  Parts wait: PSU-3000W             0.81 ->   3.90    +3.09  (42% of increase)
+  Parts wait: other parts           1.85 ->   1.97    +0.12  (2% of increase)
+  Other queues                      3.33 ->   3.40    +0.08  (1% of increase)
+  Test run time (incl. retests)     2.35 ->   2.35    +0.00  (0% of increase)
+  Hands-on work                     1.96 ->   1.93    -0.02  (-0% of increase)
+  Total                            12.09 ->  19.48    +7.39
+
+Pareto of idle time, Recent (Sep to Nov): top reasons
+  Queue before Test                5.92 days/unit   39%  cumulative  39%
+  Parts wait: PSU-3000W            3.90 days/unit   26%  cumulative  65%
+  Queue before Diagnosis           1.52 days/unit   10%  cumulative  75%
+  Queue before Shipping            1.03 days/unit    7%  cumulative  81%
+  Queue before Repair              0.46 days/unit    3%  cumulative  84%
+  Parts wait: NIC-400G             0.43 days/unit    3%  cumulative  87%
+
+Driver 1: PSU-3000W parts waits
+  Average PSU wait 4.5 -> 17.5 days; PSU repairs that had to wait 72% -> 95%
+  Tracker notes on PSU requests since Jun 29: Allocated to production line (96); No stock, supplier backorder (84); Expedite requested (79); Production has priority on PSU (79); Supplier backorder (70)
+
+Driver 2: test queue
+  Queue before Test 1.8 -> 5.9 days per unit
+  Tests started per week by station: TS-01 27 -> 41; TS-02 26 -> 39; TS-03 27 -> 0
+  NFF units use 15% of test runs in the recent period

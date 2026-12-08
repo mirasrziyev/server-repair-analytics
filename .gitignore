@@ -1,0 +1,16 @@
+# Local settings and secrets
+.env
+.vscode/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# Generated database (rebuilt by run_pipeline.py)
+data/*.db
+
+# Tableau Public autosave and backup files
+*.twbr
+*.tmp
+~$*

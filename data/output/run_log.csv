@@ -1,0 +1,2 @@
+run_at_utc,database,tickets_in,repair_visits,qms_in,tracker_in,exceptions,high_severity,critical_checks
+2026-12-08 12:18:03,sqlite,4289,4259,4132,2654,660,90,passed

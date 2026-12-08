@@ -1,0 +1,661 @@
+rule_id,rule_name,severity,source_system,owner,record_id,serial_number,detail,action
+TKT-01,Duplicate ticket: unit scanned in twice,High,Repair system,Repair system admin,RT102615,C260434200,Second ticket for the same unit on 2026-06-30 11:17,Void the duplicate so it stops counting as backlog
+TKT-01,Duplicate ticket: unit scanned in twice,High,Repair system,Repair system admin,RT101731,C261144207,Second ticket for the same unit on 2026-04-09 13:03,Void the duplicate so it stops counting as backlog
+TKT-01,Duplicate ticket: unit scanned in twice,High,Repair system,Repair system admin,RT100741,C263101215,Second ticket for the same unit on 2026-01-09 17:32,Void the duplicate so it stops counting as backlog
+TKT-01,Duplicate ticket: unit scanned in twice,High,Repair system,Repair system admin,RT102725,C264624948,Second ticket for the same unit on 2026-07-10 07:20,Void the duplicate so it stops counting as backlog
+TKT-01,Duplicate ticket: unit scanned in twice,High,Repair system,Repair system admin,RT101911,C265655070,Second ticket for the same unit on 2026-04-24 19:07,Void the duplicate so it stops counting as backlog
+TKT-01,Duplicate ticket: unit scanned in twice,High,Repair system,Repair system admin,RT102635,C267168806,Second ticket for the same unit on 2026-07-01 16:24,Void the duplicate so it stops counting as backlog
+TKT-01,Duplicate ticket: unit scanned in twice,High,Repair system,Repair system admin,RT103213,C267204480,Second ticket for the same unit on 2026-08-21 15:13,Void the duplicate so it stops counting as backlog
+TKT-01,Duplicate ticket: unit scanned in twice,High,Repair system,Repair system admin,RT104072,C267205929,Second ticket for the same unit on 2026-11-11 08:42,Void the duplicate so it stops counting as backlog
+TKT-01,Duplicate ticket: unit scanned in twice,High,Repair system,Repair system admin,RT101565,C267586956,Second ticket for the same unit on 2026-03-25 07:58,Void the duplicate so it stops counting as backlog
+TKT-01,Duplicate ticket: unit scanned in twice,High,Repair system,Repair system admin,RT102535,C267924668,Second ticket for the same unit on 2026-06-23 17:36,Void the duplicate so it stops counting as backlog
+TKT-01,Duplicate ticket: unit scanned in twice,High,Repair system,Repair system admin,RT102867,C269355935,Second ticket for the same unit on 2026-07-24 07:33,Void the duplicate so it stops counting as backlog
+TKT-01,Duplicate ticket: unit scanned in twice,High,Repair system,Repair system admin,RT101903,G261683896,Second ticket for the same unit on 2026-04-24 14:19,Void the duplicate so it stops counting as backlog
+TKT-01,Duplicate ticket: unit scanned in twice,High,Repair system,Repair system admin,RT101947,G261801191,Second ticket for the same unit on 2026-04-29 07:29,Void the duplicate so it stops counting as backlog
+TKT-01,Duplicate ticket: unit scanned in twice,High,Repair system,Repair system admin,RT102200,G262249779,Second ticket for the same unit on 2026-05-22 10:59,Void the duplicate so it stops counting as backlog
+TKT-01,Duplicate ticket: unit scanned in twice,High,Repair system,Repair system admin,RT101501,G262377143,Second ticket for the same unit on 2026-03-19 08:07,Void the duplicate so it stops counting as backlog
+TKT-01,Duplicate ticket: unit scanned in twice,High,Repair system,Repair system admin,RT102444,G263318284,Second ticket for the same unit on 2026-06-16 09:03,Void the duplicate so it stops counting as backlog
+TKT-01,Duplicate ticket: unit scanned in twice,High,Repair system,Repair system admin,RT102841,G263577525,Second ticket for the same unit on 2026-07-21 12:25,Void the duplicate so it stops counting as backlog
+TKT-01,Duplicate ticket: unit scanned in twice,High,Repair system,Repair system admin,RT102633,G264776519,Second ticket for the same unit on 2026-07-01 15:32,Void the duplicate so it stops counting as backlog
+TKT-01,Duplicate ticket: unit scanned in twice,High,Repair system,Repair system admin,RT101675,G266467005,Second ticket for the same unit on 2026-04-03 13:08,Void the duplicate so it stops counting as backlog
+TKT-01,Duplicate ticket: unit scanned in twice,High,Repair system,Repair system admin,RT101403,G267841615,Second ticket for the same unit on 2026-03-09 18:20,Void the duplicate so it stops counting as backlog
+TKT-01,Duplicate ticket: unit scanned in twice,High,Repair system,Repair system admin,RT103244,G269317022,Second ticket for the same unit on 2026-08-25 15:37,Void the duplicate so it stops counting as backlog
+TKT-01,Duplicate ticket: unit scanned in twice,High,Repair system,Repair system admin,RT104267,R260615794,Second ticket for the same unit on 2026-11-26 11:38,Void the duplicate so it stops counting as backlog
+TKT-01,Duplicate ticket: unit scanned in twice,High,Repair system,Repair system admin,RT104237,R261306617,Second ticket for the same unit on 2026-11-24 15:17,Void the duplicate so it stops counting as backlog
+TKT-01,Duplicate ticket: unit scanned in twice,High,Repair system,Repair system admin,RT103392,R262532156,Second ticket for the same unit on 2026-09-08 17:40,Void the duplicate so it stops counting as backlog
+TKT-01,Duplicate ticket: unit scanned in twice,High,Repair system,Repair system admin,RT101826,R268680172,Second ticket for the same unit on 2026-04-17 14:14,Void the duplicate so it stops counting as backlog
+TKT-01,Duplicate ticket: unit scanned in twice,High,Repair system,Repair system admin,RT101239,R269369065,Second ticket for the same unit on 2026-02-24 08:10,Void the duplicate so it stops counting as backlog
+TKT-01,Duplicate ticket: unit scanned in twice,High,Repair system,Repair system admin,RT101344,S262282967,Second ticket for the same unit on 2026-03-04 15:45,Void the duplicate so it stops counting as backlog
+TKT-01,Duplicate ticket: unit scanned in twice,High,Repair system,Repair system admin,RT103735,S264109531,Second ticket for the same unit on 2026-10-12 09:30,Void the duplicate so it stops counting as backlog
+TKT-01,Duplicate ticket: unit scanned in twice,High,Repair system,Repair system admin,RT104213,S264293302,Second ticket for the same unit on 2026-11-23 11:05,Void the duplicate so it stops counting as backlog
+TKT-01,Duplicate ticket: unit scanned in twice,High,Repair system,Repair system admin,RT102655,S269227911,Second ticket for the same unit on 2026-07-02 16:55,Void the duplicate so it stops counting as backlog
+TKT-02,Ship date is before the receipt date,Medium,Repair system,Repair supervisor,RT101616,S269762892,"Shipped 2025-04-06 03:57, received 2026-03-30 10:44",Correct the ship date (dashboard uses the Shipping step end meanwhile)
+TKT-02,Ship date is before the receipt date,Medium,Repair system,Repair supervisor,RT102698,C260397807,"Shipped 2025-07-26 08:21, received 2026-07-07 18:50",Correct the ship date (dashboard uses the Shipping step end meanwhile)
+TKT-02,Ship date is before the receipt date,Medium,Repair system,Repair supervisor,RT103095,S261640204,"Shipped 2025-08-26 20:11, received 2026-08-13 10:46",Correct the ship date (dashboard uses the Shipping step end meanwhile)
+TKT-02,Ship date is before the receipt date,Medium,Repair system,Repair supervisor,RT103248,G261742508,"Shipped 2025-09-06 05:29, received 2026-08-25 16:43",Correct the ship date (dashboard uses the Shipping step end meanwhile)
+TKT-02,Ship date is before the receipt date,Medium,Repair system,Repair supervisor,RT103326,S266757665,"Shipped 2025-09-12 00:21, received 2026-09-02 10:31",Correct the ship date (dashboard uses the Shipping step end meanwhile)
+TKT-02,Ship date is before the receipt date,Medium,Repair system,Repair supervisor,RT103803,G266317430,"Shipped 2025-11-02 22:26, received 2026-10-19 16:49",Correct the ship date (dashboard uses the Shipping step end meanwhile)
+TKT-03,Status is Shipped but the ship date is blank,Medium,Repair system,Repair supervisor,RT101036,S263078334,Status updated 2026-02-17 08:47,Fill in the ship date (dashboard uses the Shipping step end meanwhile)
+TKT-03,Status is Shipped but the ship date is blank,Medium,Repair system,Repair supervisor,RT101680,C266533951,Status updated 2026-04-11 20:04,Fill in the ship date (dashboard uses the Shipping step end meanwhile)
+TKT-03,Status is Shipped but the ship date is blank,Medium,Repair system,Repair supervisor,RT102108,C265383447,Status updated 2026-05-27 23:13,Fill in the ship date (dashboard uses the Shipping step end meanwhile)
+TKT-03,Status is Shipped but the ship date is blank,Medium,Repair system,Repair supervisor,RT102295,C267183684,Status updated 2026-06-09 17:36,Fill in the ship date (dashboard uses the Shipping step end meanwhile)
+TKT-03,Status is Shipped but the ship date is blank,Medium,Repair system,Repair supervisor,RT102308,C265450347,Status updated 2026-06-12 17:50,Fill in the ship date (dashboard uses the Shipping step end meanwhile)
+TKT-03,Status is Shipped but the ship date is blank,Medium,Repair system,Repair supervisor,RT102620,C267092289,Status updated 2026-07-10 05:40,Fill in the ship date (dashboard uses the Shipping step end meanwhile)
+TKT-03,Status is Shipped but the ship date is blank,Medium,Repair system,Repair supervisor,RT102832,C268355681,Status updated 2026-07-29 21:01,Fill in the ship date (dashboard uses the Shipping step end meanwhile)
+TKT-03,Status is Shipped but the ship date is blank,Medium,Repair system,Repair supervisor,RT103178,S261194330,Status updated 2026-08-30 16:14,Fill in the ship date (dashboard uses the Shipping step end meanwhile)
+QMS-01,QMS record has no serial number,Medium,QMS,Quality engineer,Q25-00032,,Matched through ticket reference RT100032,Add the serial in QMS
+QMS-01,QMS record has no serial number,Medium,QMS,Quality engineer,Q25-00044,,Matched through ticket reference RT100023,Add the serial in QMS
+QMS-01,QMS record has no serial number,Medium,QMS,Quality engineer,Q25-00126,,Matched through ticket reference RT100107,Add the serial in QMS
+QMS-01,QMS record has no serial number,Medium,QMS,Quality engineer,Q25-00196,,Matched through ticket reference RT100195,Add the serial in QMS
+QMS-01,QMS record has no serial number,Medium,QMS,Quality engineer,Q25-00223,,Matched through ticket reference RT100227,Add the serial in QMS
+QMS-01,QMS record has no serial number,Medium,QMS,Quality engineer,Q25-00338,,Matched through ticket reference RT100359,Add the serial in QMS
+QMS-01,QMS record has no serial number,Medium,QMS,Quality engineer,Q25-00403,,Could not be matched to a repair,Add the serial in QMS
+QMS-01,QMS record has no serial number,Medium,QMS,Quality engineer,Q25-00458,,Matched through ticket reference RT100466,Add the serial in QMS
+QMS-01,QMS record has no serial number,Medium,QMS,Quality engineer,Q25-00503,,Matched through ticket reference RT100518,Add the serial in QMS
+QMS-01,QMS record has no serial number,Medium,QMS,Quality engineer,Q25-00514,,Matched through ticket reference RT100536,Add the serial in QMS
+QMS-01,QMS record has no serial number,Medium,QMS,Quality engineer,Q25-00522,,Matched through ticket reference RT100535,Add the serial in QMS
+QMS-01,QMS record has no serial number,Medium,QMS,Quality engineer,Q26-00602,,Matched through ticket reference RT100617,Add the serial in QMS
+QMS-01,QMS record has no serial number,Medium,QMS,Quality engineer,Q26-00626,,Matched through ticket reference RT100651,Add the serial in QMS
+QMS-01,QMS record has no serial number,Medium,QMS,Quality engineer,Q26-00671,,Matched through ticket reference RT100697,Add the serial in QMS
+QMS-01,QMS record has no serial number,Medium,QMS,Quality engineer,Q26-00722,,Matched through ticket reference RT100721,Add the serial in QMS
+QMS-01,QMS record has no serial number,Medium,QMS,Quality engineer,Q26-00737,,Matched through ticket reference RT100761,Add the serial in QMS
+QMS-01,QMS record has no serial number,Medium,QMS,Quality engineer,Q26-00765,,Matched through ticket reference RT100788,Add the serial in QMS
+QMS-01,QMS record has no serial number,Medium,QMS,Quality engineer,Q26-00850,,Could not be matched to a repair,Add the serial in QMS
+QMS-01,QMS record has no serial number,Medium,QMS,Quality engineer,Q26-00922,,Matched through ticket reference RT100961,Add the serial in QMS
+QMS-01,QMS record has no serial number,Medium,QMS,Quality engineer,Q26-00928,,Matched through ticket reference RT100969,Add the serial in QMS
+QMS-01,QMS record has no serial number,Medium,QMS,Quality engineer,Q26-00930,,Matched through ticket reference RT100965,Add the serial in QMS
+QMS-01,QMS record has no serial number,Medium,QMS,Quality engineer,Q26-00958,,Matched through ticket reference RT101007,Add the serial in QMS
+QMS-01,QMS record has no serial number,Medium,QMS,Quality engineer,Q26-00969,,Matched through ticket reference RT101020,Add the serial in QMS
+QMS-01,QMS record has no serial number,Medium,QMS,Quality engineer,Q26-01067,,Matched through ticket reference RT101083,Add the serial in QMS
+QMS-01,QMS record has no serial number,Medium,QMS,Quality engineer,Q26-01172,,Matched through ticket reference RT101197,Add the serial in QMS
+QMS-01,QMS record has no serial number,Medium,QMS,Quality engineer,Q26-01208,,Matched through ticket reference RT101280,Add the serial in QMS
+QMS-01,QMS record has no serial number,Medium,QMS,Quality engineer,Q26-01228,,Matched through ticket reference RT101262,Add the serial in QMS
+QMS-01,QMS record has no serial number,Medium,QMS,Quality engineer,Q26-01279,,Could not be matched to a repair,Add the serial in QMS
+QMS-01,QMS record has no serial number,Medium,QMS,Quality engineer,Q26-01296,,Could not be matched to a repair,Add the serial in QMS
+QMS-01,QMS record has no serial number,Medium,QMS,Quality engineer,Q26-01301,,Matched through ticket reference RT101347,Add the serial in QMS
+QMS-01,QMS record has no serial number,Medium,QMS,Quality engineer,Q26-01370,,Matched through ticket reference RT101426,Add the serial in QMS
+QMS-01,QMS record has no serial number,Medium,QMS,Quality engineer,Q26-01406,,Matched through ticket reference RT101455,Add the serial in QMS
+QMS-01,QMS record has no serial number,Medium,QMS,Quality engineer,Q26-01556,,Could not be matched to a repair,Add the serial in QMS
+QMS-01,QMS record has no serial number,Medium,QMS,Quality engineer,Q26-01583,,Matched through ticket reference RT101646,Add the serial in QMS
+QMS-01,QMS record has no serial number,Medium,QMS,Quality engineer,Q26-01644,,Matched through ticket reference RT101697,Add the serial in QMS
+QMS-01,QMS record has no serial number,Medium,QMS,Quality engineer,Q26-01668,,Could not be matched to a repair,Add the serial in QMS
+QMS-01,QMS record has no serial number,Medium,QMS,Quality engineer,Q26-01787,,Could not be matched to a repair,Add the serial in QMS
+QMS-01,QMS record has no serial number,Medium,QMS,Quality engineer,Q26-01851,,Could not be matched to a repair,Add the serial in QMS
+QMS-01,QMS record has no serial number,Medium,QMS,Quality engineer,Q26-01880,,Matched through ticket reference RT101968,Add the serial in QMS
+QMS-01,QMS record has no serial number,Medium,QMS,Quality engineer,Q26-01900,,Could not be matched to a repair,Add the serial in QMS
+QMS-01,QMS record has no serial number,Medium,QMS,Quality engineer,Q26-01906,,Matched through ticket reference RT101969,Add the serial in QMS
+QMS-01,QMS record has no serial number,Medium,QMS,Quality engineer,Q26-01916,,Matched through ticket reference RT102002,Add the serial in QMS
+QMS-01,QMS record has no serial number,Medium,QMS,Quality engineer,Q26-01980,,Matched through ticket reference RT102046,Add the serial in QMS
+QMS-01,QMS record has no serial number,Medium,QMS,Quality engineer,Q26-02050,,Matched through ticket reference RT102140,Add the serial in QMS
+QMS-01,QMS record has no serial number,Medium,QMS,Quality engineer,Q26-02100,,Could not be matched to a repair,Add the serial in QMS
+QMS-01,QMS record has no serial number,Medium,QMS,Quality engineer,Q26-02202,,Could not be matched to a repair,Add the serial in QMS
+QMS-01,QMS record has no serial number,Medium,QMS,Quality engineer,Q26-02248,,Could not be matched to a repair,Add the serial in QMS
+QMS-01,QMS record has no serial number,Medium,QMS,Quality engineer,Q26-02288,,Could not be matched to a repair,Add the serial in QMS
+QMS-01,QMS record has no serial number,Medium,QMS,Quality engineer,Q26-02316,,Matched through ticket reference RT102399,Add the serial in QMS
+QMS-01,QMS record has no serial number,Medium,QMS,Quality engineer,Q26-02325,,Could not be matched to a repair,Add the serial in QMS
+QMS-01,QMS record has no serial number,Medium,QMS,Quality engineer,Q26-02345,,Matched through ticket reference RT102422,Add the serial in QMS
+QMS-01,QMS record has no serial number,Medium,QMS,Quality engineer,Q26-02433,,Matched through ticket reference RT102516,Add the serial in QMS
+QMS-01,QMS record has no serial number,Medium,QMS,Quality engineer,Q26-02455,,Matched through ticket reference RT102540,Add the serial in QMS
+QMS-01,QMS record has no serial number,Medium,QMS,Quality engineer,Q26-02525,,Matched through ticket reference RT102626,Add the serial in QMS
+QMS-01,QMS record has no serial number,Medium,QMS,Quality engineer,Q26-02605,,Matched through ticket reference RT102677,Add the serial in QMS
+QMS-01,QMS record has no serial number,Medium,QMS,Quality engineer,Q26-02660,,Matched through ticket reference RT102769,Add the serial in QMS
+QMS-01,QMS record has no serial number,Medium,QMS,Quality engineer,Q26-02689,,Matched through ticket reference RT102798,Add the serial in QMS
+QMS-01,QMS record has no serial number,Medium,QMS,Quality engineer,Q26-02732,,Matched through ticket reference RT102844,Add the serial in QMS
+QMS-01,QMS record has no serial number,Medium,QMS,Quality engineer,Q26-02733,,Matched through ticket reference RT102849,Add the serial in QMS
+QMS-01,QMS record has no serial number,Medium,QMS,Quality engineer,Q26-02747,,Matched through ticket reference RT102856,Add the serial in QMS
+QMS-01,QMS record has no serial number,Medium,QMS,Quality engineer,Q26-02807,,Matched through ticket reference RT102927,Add the serial in QMS
+QMS-01,QMS record has no serial number,Medium,QMS,Quality engineer,Q26-02820,,Could not be matched to a repair,Add the serial in QMS
+QMS-01,QMS record has no serial number,Medium,QMS,Quality engineer,Q26-02834,,Matched through ticket reference RT102955,Add the serial in QMS
+QMS-01,QMS record has no serial number,Medium,QMS,Quality engineer,Q26-02857,,Matched through ticket reference RT102967,Add the serial in QMS
+QMS-01,QMS record has no serial number,Medium,QMS,Quality engineer,Q26-03063,,Matched through ticket reference RT103180,Add the serial in QMS
+QMS-01,QMS record has no serial number,Medium,QMS,Quality engineer,Q26-03125,,Matched through ticket reference RT103230,Add the serial in QMS
+QMS-01,QMS record has no serial number,Medium,QMS,Quality engineer,Q26-03144,,Matched through ticket reference RT103274,Add the serial in QMS
+QMS-01,QMS record has no serial number,Medium,QMS,Quality engineer,Q26-03153,,Could not be matched to a repair,Add the serial in QMS
+QMS-01,QMS record has no serial number,Medium,QMS,Quality engineer,Q26-03159,,Matched through ticket reference RT103285,Add the serial in QMS
+QMS-01,QMS record has no serial number,Medium,QMS,Quality engineer,Q26-03246,,Matched through ticket reference RT103367,Add the serial in QMS
+QMS-01,QMS record has no serial number,Medium,QMS,Quality engineer,Q26-03324,,Matched through ticket reference RT103467,Add the serial in QMS
+QMS-01,QMS record has no serial number,Medium,QMS,Quality engineer,Q26-03330,,Matched through ticket reference RT103461,Add the serial in QMS
+QMS-01,QMS record has no serial number,Medium,QMS,Quality engineer,Q26-03336,,Matched through ticket reference RT103476,Add the serial in QMS
+QMS-01,QMS record has no serial number,Medium,QMS,Quality engineer,Q26-03383,,Matched through ticket reference RT103526,Add the serial in QMS
+QMS-01,QMS record has no serial number,Medium,QMS,Quality engineer,Q26-03409,,Matched through ticket reference RT103536,Add the serial in QMS
+QMS-01,QMS record has no serial number,Medium,QMS,Quality engineer,Q26-03448,,Could not be matched to a repair,Add the serial in QMS
+QMS-01,QMS record has no serial number,Medium,QMS,Quality engineer,Q26-03484,,Matched through ticket reference RT103592,Add the serial in QMS
+QMS-01,QMS record has no serial number,Medium,QMS,Quality engineer,Q26-03546,,Matched through ticket reference RT103703,Add the serial in QMS
+QMS-01,QMS record has no serial number,Medium,QMS,Quality engineer,Q26-03799,,Could not be matched to a repair,Add the serial in QMS
+QMS-01,QMS record has no serial number,Medium,QMS,Quality engineer,Q26-03999,,Matched through ticket reference RT104135,Add the serial in QMS
+QMS-01,QMS record has no serial number,Medium,QMS,Quality engineer,Q26-04044,,Could not be matched to a repair,Add the serial in QMS
+QMS-01,QMS record has no serial number,Medium,QMS,Quality engineer,Q26-04053,,Matched through ticket reference RT104203,Add the serial in QMS
+QMS-02,QMS record matches no repair ticket,High,QMS,Quality engineer,Q26-01241,G266590004,"SN as entered: G266590004, opened 2026-03-01",Check the serial for a typo and correct it
+QMS-02,QMS record matches no repair ticket,High,QMS,Quality engineer,Q26-01343,G264257152,"SN as entered: G264257152, opened 2026-03-11",Check the serial for a typo and correct it
+QMS-02,QMS record matches no repair ticket,High,QMS,Quality engineer,Q26-01551,S265369990,"SN as entered: S265369990, opened 2026-03-30",Check the serial for a typo and correct it
+QMS-02,QMS record matches no repair ticket,High,QMS,Quality engineer,Q26-02036,C268790083,"SN as entered: C268790083, opened 2026-05-16",Check the serial for a typo and correct it
+QMS-02,QMS record matches no repair ticket,High,QMS,Quality engineer,Q26-02131,C269072671,"SN as entered: C269072671, opened 2026-05-26",Check the serial for a typo and correct it
+QMS-02,QMS record matches no repair ticket,High,QMS,Quality engineer,Q26-03495,S262826036,"SN as entered: S262826036, opened 2026-10-05",Check the serial for a typo and correct it
+QMS-02,QMS record matches no repair ticket,High,QMS,Quality engineer,Q26-03653,R262526914,"SN as entered: R262526914, opened 2026-10-20",Check the serial for a typo and correct it
+QMS-02,QMS record matches no repair ticket,High,QMS,Quality engineer,Q26-03826,C260771108,"SN as entered: C260771108, opened 2026-11-05",Check the serial for a typo and correct it
+QMS-02,QMS record matches no repair ticket,High,QMS,Quality engineer,Q26-04060,S266573065,"SN as entered: S266573065, opened 2026-11-25",Check the serial for a typo and correct it
+QMS-02,QMS record matches no repair ticket,High,QMS,Quality engineer,Q26-04087,C260945920,"SN as entered: C260945920, opened 2026-11-27",Check the serial for a typo and correct it
+QMS-03,Duplicate QMS record for the same defect,Medium,QMS,Quality engineer,Q26-09009,C260149208,"Same serial, defect and open date as an earlier record",Cancel the duplicate record
+QMS-03,Duplicate QMS record for the same defect,Medium,QMS,Quality engineer,Q26-09007,C264266349,"Same serial, defect and open date as an earlier record",Cancel the duplicate record
+QMS-03,Duplicate QMS record for the same defect,Medium,QMS,Quality engineer,Q26-09008,C264364407,"Same serial, defect and open date as an earlier record",Cancel the duplicate record
+QMS-03,Duplicate QMS record for the same defect,Medium,QMS,Quality engineer,Q26-09000,G266303333,"Same serial, defect and open date as an earlier record",Cancel the duplicate record
+QMS-03,Duplicate QMS record for the same defect,Medium,QMS,Quality engineer,Q26-09003,G268272545,"Same serial, defect and open date as an earlier record",Cancel the duplicate record
+QMS-03,Duplicate QMS record for the same defect,Medium,QMS,Quality engineer,Q26-09005,G268402422,"Same serial, defect and open date as an earlier record",Cancel the duplicate record
+QMS-03,Duplicate QMS record for the same defect,Medium,QMS,Quality engineer,Q26-09004,G268445980,"Same serial, defect and open date as an earlier record",Cancel the duplicate record
+QMS-03,Duplicate QMS record for the same defect,Medium,QMS,Quality engineer,Q26-09001,R266430558,"Same serial, defect and open date as an earlier record",Cancel the duplicate record
+QMS-03,Duplicate QMS record for the same defect,Medium,QMS,Quality engineer,Q26-09002,R266785197,"Same serial, defect and open date as an earlier record",Cancel the duplicate record
+QMS-03,Duplicate QMS record for the same defect,Medium,QMS,Quality engineer,Q26-09006,S264253210,"Same serial, defect and open date as an earlier record",Cancel the duplicate record
+QMS-04,Closed in QMS while the unit is still in repair,High,QMS,Quality engineer,Q26-03658,S264864712,"QMS closed 2026-10-23, repair status In Test",Reopen the QMS record
+QMS-04,Closed in QMS while the unit is still in repair,High,QMS,Quality engineer,Q26-03733,R261894376,"QMS closed 2026-10-31, repair status Awaiting Test",Reopen the QMS record
+QMS-04,Closed in QMS while the unit is still in repair,High,QMS,Quality engineer,Q26-03745,S262681272,"QMS closed 2026-11-01, repair status In Test",Reopen the QMS record
+QMS-04,Closed in QMS while the unit is still in repair,High,QMS,Quality engineer,Q26-03763,R269101605,"QMS closed 2026-11-02, repair status In Test",Reopen the QMS record
+QMS-04,Closed in QMS while the unit is still in repair,High,QMS,Quality engineer,Q26-03812,R263915902,"QMS closed 2026-11-06, repair status Awaiting Test",Reopen the QMS record
+QMS-04,Closed in QMS while the unit is still in repair,High,QMS,Quality engineer,Q26-03818,G261887367,"QMS closed 2026-11-06, repair status In Test",Reopen the QMS record
+QMS-04,Closed in QMS while the unit is still in repair,High,QMS,Quality engineer,Q26-03884,G263446495,"QMS closed 2026-11-10, repair status Awaiting Shipping",Reopen the QMS record
+QMS-04,Closed in QMS while the unit is still in repair,High,QMS,Quality engineer,Q26-03885,G268314402,"QMS closed 2026-11-10, repair status In Test",Reopen the QMS record
+QMS-04,Closed in QMS while the unit is still in repair,High,QMS,Quality engineer,Q26-03908,C269595690,"QMS closed 2026-11-14, repair status Awaiting Shipping",Reopen the QMS record
+QMS-04,Closed in QMS while the unit is still in repair,High,QMS,Quality engineer,Q26-03909,S268853408,"QMS closed 2026-11-14, repair status In Test",Reopen the QMS record
+QMS-04,Closed in QMS while the unit is still in repair,High,QMS,Quality engineer,Q26-04015,S262379371,"QMS closed 2026-11-23, repair status Awaiting Shipping",Reopen the QMS record
+QMS-04,Closed in QMS while the unit is still in repair,High,QMS,Quality engineer,Q26-04032,C269527551,"QMS closed 2026-11-24, repair status Awaiting Parts",Reopen the QMS record
+QMS-04,Closed in QMS while the unit is still in repair,High,QMS,Quality engineer,Q26-04046,S264936185,"QMS closed 2026-11-26, repair status Awaiting Parts",Reopen the QMS record
+QMS-04,Closed in QMS while the unit is still in repair,High,QMS,Quality engineer,Q26-04059,C264143355,"QMS closed 2026-11-27, repair status Awaiting Test",Reopen the QMS record
+QMS-04,Closed in QMS while the unit is still in repair,High,QMS,Quality engineer,Q26-04075,C268047895,"QMS closed 2026-11-28, repair status Awaiting Repair",Reopen the QMS record
+QMS-04,Closed in QMS while the unit is still in repair,High,QMS,Quality engineer,Q26-04079,C266367409,"QMS closed 2026-11-29, repair status In Test",Reopen the QMS record
+QMS-04,Closed in QMS while the unit is still in repair,High,QMS,Quality engineer,Q26-04085,R265740670,"QMS closed 2026-11-29, repair status Awaiting Parts",Reopen the QMS record
+QMS-04,Closed in QMS while the unit is still in repair,High,QMS,Quality engineer,Q26-04094,C269239801,"QMS closed 2026-11-30, repair status Awaiting Test",Reopen the QMS record
+QMS-04,Closed in QMS while the unit is still in repair,High,QMS,Quality engineer,Q26-04105,C268645978,"QMS closed 2026-11-30, repair status Awaiting Parts",Reopen the QMS record
+QMS-04,Closed in QMS while the unit is still in repair,High,QMS,Quality engineer,Q26-04118,G262228069,"QMS closed 2026-12-01, repair status Awaiting Repair",Reopen the QMS record
+QMS-05,Still open in QMS 14+ days after the unit shipped,Low,QMS,Quality engineer,Q25-00006,C267649988,Unit shipped 2025-11-11,Close the QMS record
+QMS-05,Still open in QMS 14+ days after the unit shipped,Low,QMS,Quality engineer,Q25-00091,C267926512,Unit shipped 2025-11-21,Close the QMS record
+QMS-05,Still open in QMS 14+ days after the unit shipped,Low,QMS,Quality engineer,Q25-00144,R268463368,Unit shipped 2025-11-30,Close the QMS record
+QMS-05,Still open in QMS 14+ days after the unit shipped,Low,QMS,Quality engineer,Q25-00556,G267631554,Unit shipped 2026-01-05,Close the QMS record
+QMS-05,Still open in QMS 14+ days after the unit shipped,Low,QMS,Quality engineer,Q25-00586,S263927292,Unit shipped 2026-01-05,Close the QMS record
+QMS-05,Still open in QMS 14+ days after the unit shipped,Low,QMS,Quality engineer,Q26-00607,S269178599,Unit shipped 2026-01-08,Close the QMS record
+QMS-05,Still open in QMS 14+ days after the unit shipped,Low,QMS,Quality engineer,Q26-00682,S265994268,Unit shipped 2026-01-22,Close the QMS record
+QMS-05,Still open in QMS 14+ days after the unit shipped,Low,QMS,Quality engineer,Q26-00719,R260178609,Unit shipped 2026-01-19,Close the QMS record
+QMS-05,Still open in QMS 14+ days after the unit shipped,Low,QMS,Quality engineer,Q26-00758,G262402489,Unit shipped 2026-01-31,Close the QMS record
+QMS-05,Still open in QMS 14+ days after the unit shipped,Low,QMS,Quality engineer,Q26-00787,C269209560,Unit shipped 2026-01-27,Close the QMS record
+QMS-05,Still open in QMS 14+ days after the unit shipped,Low,QMS,Quality engineer,Q26-00798,G268983753,Unit shipped 2026-02-02,Close the QMS record
+QMS-05,Still open in QMS 14+ days after the unit shipped,Low,QMS,Quality engineer,Q26-00815,C268004703,Unit shipped 2026-01-30,Close the QMS record
+QMS-05,Still open in QMS 14+ days after the unit shipped,Low,QMS,Quality engineer,Q26-01054,C261998194,Unit shipped 2026-02-20,Close the QMS record
+QMS-05,Still open in QMS 14+ days after the unit shipped,Low,QMS,Quality engineer,Q26-01093,S266024169,Unit shipped 2026-02-28,Close the QMS record
+QMS-05,Still open in QMS 14+ days after the unit shipped,Low,QMS,Quality engineer,Q26-01099,G267508363,Unit shipped 2026-02-25,Close the QMS record
+QMS-05,Still open in QMS 14+ days after the unit shipped,Low,QMS,Quality engineer,Q26-01451,R267425507,Unit shipped 2026-03-30,Close the QMS record
+QMS-05,Still open in QMS 14+ days after the unit shipped,Low,QMS,Quality engineer,Q26-01559,G260420664,Unit shipped 2026-04-10,Close the QMS record
+QMS-05,Still open in QMS 14+ days after the unit shipped,Low,QMS,Quality engineer,Q26-01580,C268402510,Unit shipped 2026-04-07,Close the QMS record
+QMS-05,Still open in QMS 14+ days after the unit shipped,Low,QMS,Quality engineer,Q26-01630,C264147542,Unit shipped 2026-04-23,Close the QMS record
+QMS-05,Still open in QMS 14+ days after the unit shipped,Low,QMS,Quality engineer,Q26-01715,G263447661,Unit shipped 2026-04-22,Close the QMS record
+QMS-05,Still open in QMS 14+ days after the unit shipped,Low,QMS,Quality engineer,Q26-02081,G265845246,Unit shipped 2026-05-28,Close the QMS record
+QMS-05,Still open in QMS 14+ days after the unit shipped,Low,QMS,Quality engineer,Q26-02259,G266537437,Unit shipped 2026-06-17,Close the QMS record
+QMS-05,Still open in QMS 14+ days after the unit shipped,Low,QMS,Quality engineer,Q26-02265,C266109490,Unit shipped 2026-06-13,Close the QMS record
+QMS-05,Still open in QMS 14+ days after the unit shipped,Low,QMS,Quality engineer,Q26-02386,G269689749,Unit shipped 2026-07-02,Close the QMS record
+QMS-05,Still open in QMS 14+ days after the unit shipped,Low,QMS,Quality engineer,Q26-02416,C265289855,Unit shipped 2026-07-06,Close the QMS record
+QMS-05,Still open in QMS 14+ days after the unit shipped,Low,QMS,Quality engineer,Q26-02454,R261006894,Unit shipped 2026-07-01,Close the QMS record
+QMS-05,Still open in QMS 14+ days after the unit shipped,Low,QMS,Quality engineer,Q26-02492,C260950842,Unit shipped 2026-07-05,Close the QMS record
+QMS-05,Still open in QMS 14+ days after the unit shipped,Low,QMS,Quality engineer,Q26-02498,C265583288,Unit shipped 2026-07-13,Close the QMS record
+QMS-05,Still open in QMS 14+ days after the unit shipped,Low,QMS,Quality engineer,Q26-02590,R268071109,Unit shipped 2026-07-18,Close the QMS record
+QMS-05,Still open in QMS 14+ days after the unit shipped,Low,QMS,Quality engineer,Q26-02616,G266651153,Unit shipped 2026-07-28,Close the QMS record
+QMS-05,Still open in QMS 14+ days after the unit shipped,Low,QMS,Quality engineer,Q26-02633,S269749312,Unit shipped 2026-07-17,Close the QMS record
+QMS-05,Still open in QMS 14+ days after the unit shipped,Low,QMS,Quality engineer,Q26-02894,G268762271,Unit shipped 2026-08-15,Close the QMS record
+QMS-05,Still open in QMS 14+ days after the unit shipped,Low,QMS,Quality engineer,Q26-02900,C269728080,Unit shipped 2026-08-21,Close the QMS record
+QMS-05,Still open in QMS 14+ days after the unit shipped,Low,QMS,Quality engineer,Q26-03017,S260662180,Unit shipped 2026-08-26,Close the QMS record
+QMS-05,Still open in QMS 14+ days after the unit shipped,Low,QMS,Quality engineer,Q26-03044,C260442373,Unit shipped 2026-09-05,Close the QMS record
+QMS-05,Still open in QMS 14+ days after the unit shipped,Low,QMS,Quality engineer,Q26-03123,G269322794,Unit shipped 2026-09-10,Close the QMS record
+QMS-05,Still open in QMS 14+ days after the unit shipped,Low,QMS,Quality engineer,Q26-03137,G260371400,Unit shipped 2026-09-16,Close the QMS record
+QMS-05,Still open in QMS 14+ days after the unit shipped,Low,QMS,Quality engineer,Q26-03141,S269419634,Unit shipped 2026-09-12,Close the QMS record
+QMS-05,Still open in QMS 14+ days after the unit shipped,Low,QMS,Quality engineer,Q26-03196,R264908370,Unit shipped 2026-09-15,Close the QMS record
+QMS-05,Still open in QMS 14+ days after the unit shipped,Low,QMS,Quality engineer,Q26-03250,G265974775,Unit shipped 2026-09-19,Close the QMS record
+QMS-05,Still open in QMS 14+ days after the unit shipped,Low,QMS,Quality engineer,Q26-03358,C262059616,Unit shipped 2026-09-30,Close the QMS record
+QMS-05,Still open in QMS 14+ days after the unit shipped,Low,QMS,Quality engineer,Q26-03407,C262366393,Unit shipped 2026-10-13,Close the QMS record
+QMS-05,Still open in QMS 14+ days after the unit shipped,Low,QMS,Quality engineer,Q26-03475,C260821179,Unit shipped 2026-10-17,Close the QMS record
+QMS-05,Still open in QMS 14+ days after the unit shipped,Low,QMS,Quality engineer,Q26-03528,G260710025,Unit shipped 2026-10-30,Close the QMS record
+QMS-05,Still open in QMS 14+ days after the unit shipped,Low,QMS,Quality engineer,Q26-03629,G269559763,Unit shipped 2026-10-27,Close the QMS record
+QMS-06,QMS disposition conflicts with the repair result,High,QMS,Quality engineer,Q25-00330,S266506951,"QMS says NFF, repair system says Fan failure",Agree the result with the repair team and correct one system
+QMS-06,QMS disposition conflicts with the repair result,High,QMS,Quality engineer,Q25-00432,S268266114,"QMS says REPAIR, repair system says No fault found",Agree the result with the repair team and correct one system
+QMS-06,QMS disposition conflicts with the repair result,High,QMS,Quality engineer,Q26-00597,C260463166,"QMS says NFF, repair system says PSU failure",Agree the result with the repair team and correct one system
+QMS-06,QMS disposition conflicts with the repair result,High,QMS,Quality engineer,Q26-00755,G260517214,"QMS says REPAIR, repair system says No fault found",Agree the result with the repair team and correct one system
+QMS-06,QMS disposition conflicts with the repair result,High,QMS,Quality engineer,Q26-00872,C262768467,"QMS says REPAIR, repair system says No fault found",Agree the result with the repair team and correct one system
+QMS-06,QMS disposition conflicts with the repair result,High,QMS,Quality engineer,Q26-01175,G260625711,"QMS says NFF, repair system says NIC link down",Agree the result with the repair team and correct one system
+QMS-06,QMS disposition conflicts with the repair result,High,QMS,Quality engineer,Q26-01225,C262379347,"QMS says REPAIR, repair system says No fault found",Agree the result with the repair team and correct one system
+QMS-06,QMS disposition conflicts with the repair result,High,QMS,Quality engineer,Q26-01463,G263720784,"QMS says NFF, repair system says PSU failure",Agree the result with the repair team and correct one system
+QMS-06,QMS disposition conflicts with the repair result,High,QMS,Quality engineer,Q26-01710,S264522406,"QMS says REPAIR, repair system says No fault found",Agree the result with the repair team and correct one system
+QMS-06,QMS disposition conflicts with the repair result,High,QMS,Quality engineer,Q26-02045,C261011994,"QMS says NFF, repair system says Drive failure",Agree the result with the repair team and correct one system
+QMS-06,QMS disposition conflicts with the repair result,High,QMS,Quality engineer,Q26-02056,G262449110,"QMS says REPAIR, repair system says No fault found",Agree the result with the repair team and correct one system
+QMS-06,QMS disposition conflicts with the repair result,High,QMS,Quality engineer,Q26-02302,G268144279,"QMS says NFF, repair system says PSU failure",Agree the result with the repair team and correct one system
+QMS-06,QMS disposition conflicts with the repair result,High,QMS,Quality engineer,Q26-02432,G265941302,"QMS says NFF, repair system says BMC unresponsive",Agree the result with the repair team and correct one system
+QMS-06,QMS disposition conflicts with the repair result,High,QMS,Quality engineer,Q26-02661,G265624296,"QMS says NFF, repair system says Memory error",Agree the result with the repair team and correct one system
+QMS-06,QMS disposition conflicts with the repair result,High,QMS,Quality engineer,Q26-02925,G268950099,"QMS says NFF, repair system says GPU fault",Agree the result with the repair team and correct one system
+QMS-06,QMS disposition conflicts with the repair result,High,QMS,Quality engineer,Q26-02930,C265568860,"QMS says REPAIR, repair system says No fault found",Agree the result with the repair team and correct one system
+QMS-06,QMS disposition conflicts with the repair result,High,QMS,Quality engineer,Q26-03106,S265647333,"QMS says NFF, repair system says PSU failure",Agree the result with the repair team and correct one system
+QMS-06,QMS disposition conflicts with the repair result,High,QMS,Quality engineer,Q26-03433,C260227414,"QMS says REPAIR, repair system says No fault found",Agree the result with the repair team and correct one system
+QMS-06,QMS disposition conflicts with the repair result,High,QMS,Quality engineer,Q26-03491,C261515667,"QMS says NFF, repair system says Cabling issue",Agree the result with the repair team and correct one system
+QMS-06,QMS disposition conflicts with the repair result,High,QMS,Quality engineer,Q26-03840,G260469723,"QMS says NFF, repair system says GPU fault",Agree the result with the repair team and correct one system
+QMS-07,Diagnosed unit has no QMS record,Medium,QMS,Quality engineer,RT102093,C260306539,Failure code Cabling issue,Open the missing QMS record
+QMS-07,Diagnosed unit has no QMS record,Medium,QMS,Quality engineer,RT101034,C260571030,Failure code No fault found,Open the missing QMS record
+QMS-07,Diagnosed unit has no QMS record,Medium,QMS,Quality engineer,RT102792,C260725914,Failure code NIC link down,Open the missing QMS record
+QMS-07,Diagnosed unit has no QMS record,Medium,QMS,Quality engineer,RT103122,C260755103,Failure code Cabling issue,Open the missing QMS record
+QMS-07,Diagnosed unit has no QMS record,Medium,QMS,Quality engineer,RT103953,C260771180,Failure code NIC link down,Open the missing QMS record
+QMS-07,Diagnosed unit has no QMS record,Medium,QMS,Quality engineer,RT100989,C260862820,Failure code Memory error,Open the missing QMS record
+QMS-07,Diagnosed unit has no QMS record,Medium,QMS,Quality engineer,RT104243,C260945902,Failure code No fault found,Open the missing QMS record
+QMS-07,Diagnosed unit has no QMS record,Medium,QMS,Quality engineer,RT103328,C261286277,Failure code No fault found,Open the missing QMS record
+QMS-07,Diagnosed unit has no QMS record,Medium,QMS,Quality engineer,RT100935,C261432903,Failure code Memory error,Open the missing QMS record
+QMS-07,Diagnosed unit has no QMS record,Medium,QMS,Quality engineer,RT103436,C261947988,Failure code No fault found,Open the missing QMS record
+QMS-07,Diagnosed unit has no QMS record,Medium,QMS,Quality engineer,RT102946,C262357711,Failure code Fan failure,Open the missing QMS record
+QMS-07,Diagnosed unit has no QMS record,Medium,QMS,Quality engineer,RT101395,C262500111,Failure code NIC link down,Open the missing QMS record
+QMS-07,Diagnosed unit has no QMS record,Medium,QMS,Quality engineer,RT100189,C262687644,Failure code Memory error,Open the missing QMS record
+QMS-07,Diagnosed unit has no QMS record,Medium,QMS,Quality engineer,RT102118,C262878614,Failure code No fault found,Open the missing QMS record
+QMS-07,Diagnosed unit has no QMS record,Medium,QMS,Quality engineer,RT100678,C262895831,Failure code Cabling issue,Open the missing QMS record
+QMS-07,Diagnosed unit has no QMS record,Medium,QMS,Quality engineer,RT102572,C263050780,Failure code Cabling issue,Open the missing QMS record
+QMS-07,Diagnosed unit has no QMS record,Medium,QMS,Quality engineer,RT103751,C263586764,Failure code No fault found,Open the missing QMS record
+QMS-07,Diagnosed unit has no QMS record,Medium,QMS,Quality engineer,RT103263,C263679228,Failure code No fault found,Open the missing QMS record
+QMS-07,Diagnosed unit has no QMS record,Medium,QMS,Quality engineer,RT103121,C263919142,Failure code NIC link down,Open the missing QMS record
+QMS-07,Diagnosed unit has no QMS record,Medium,QMS,Quality engineer,RT100229,C263969400,Failure code NIC link down,Open the missing QMS record
+QMS-07,Diagnosed unit has no QMS record,Medium,QMS,Quality engineer,RT102892,C264043776,Failure code No fault found,Open the missing QMS record
+QMS-07,Diagnosed unit has no QMS record,Medium,QMS,Quality engineer,RT102467,C264226769,Failure code No fault found,Open the missing QMS record
+QMS-07,Diagnosed unit has no QMS record,Medium,QMS,Quality engineer,RT103005,C264537086,Failure code NIC link down,Open the missing QMS record
+QMS-07,Diagnosed unit has no QMS record,Medium,QMS,Quality engineer,RT101823,C264910818,Failure code Memory error,Open the missing QMS record
+QMS-07,Diagnosed unit has no QMS record,Medium,QMS,Quality engineer,RT103235,C265514309,Failure code PSU failure,Open the missing QMS record
+QMS-07,Diagnosed unit has no QMS record,Medium,QMS,Quality engineer,RT103503,C265766773,Failure code NIC link down,Open the missing QMS record
+QMS-07,Diagnosed unit has no QMS record,Medium,QMS,Quality engineer,RT102361,C266057319,Failure code No fault found,Open the missing QMS record
+QMS-07,Diagnosed unit has no QMS record,Medium,QMS,Quality engineer,RT100503,C266266386,Failure code No fault found,Open the missing QMS record
+QMS-07,Diagnosed unit has no QMS record,Medium,QMS,Quality engineer,RT101673,C266295854,Failure code PSU failure,Open the missing QMS record
+QMS-07,Diagnosed unit has no QMS record,Medium,QMS,Quality engineer,RT101991,C266547129,Failure code Memory error,Open the missing QMS record
+QMS-07,Diagnosed unit has no QMS record,Medium,QMS,Quality engineer,RT100917,C266573339,Failure code No fault found,Open the missing QMS record
+QMS-07,Diagnosed unit has no QMS record,Medium,QMS,Quality engineer,RT100693,C266785732,Failure code Cabling issue,Open the missing QMS record
+QMS-07,Diagnosed unit has no QMS record,Medium,QMS,Quality engineer,RT101892,C266911320,Failure code PSU failure,Open the missing QMS record
+QMS-07,Diagnosed unit has no QMS record,Medium,QMS,Quality engineer,RT104059,C266928809,Failure code PSU failure,Open the missing QMS record
+QMS-07,Diagnosed unit has no QMS record,Medium,QMS,Quality engineer,RT101534,C266953709,Failure code PSU failure,Open the missing QMS record
+QMS-07,Diagnosed unit has no QMS record,Medium,QMS,Quality engineer,RT101613,C267015263,Failure code Memory error,Open the missing QMS record
+QMS-07,Diagnosed unit has no QMS record,Medium,QMS,Quality engineer,RT102754,C267155907,Failure code No fault found,Open the missing QMS record
+QMS-07,Diagnosed unit has no QMS record,Medium,QMS,Quality engineer,RT101896,C267740240,Failure code PSU failure,Open the missing QMS record
+QMS-07,Diagnosed unit has no QMS record,Medium,QMS,Quality engineer,RT104172,C267863849,Failure code No fault found,Open the missing QMS record
+QMS-07,Diagnosed unit has no QMS record,Medium,QMS,Quality engineer,RT104053,C268022356,Failure code NIC link down,Open the missing QMS record
+QMS-07,Diagnosed unit has no QMS record,Medium,QMS,Quality engineer,RT101641,C268115967,Failure code BMC unresponsive,Open the missing QMS record
+QMS-07,Diagnosed unit has no QMS record,Medium,QMS,Quality engineer,RT102954,C268162417,Failure code Memory error,Open the missing QMS record
+QMS-07,Diagnosed unit has no QMS record,Medium,QMS,Quality engineer,RT100386,C268473116,Failure code No fault found,Open the missing QMS record
+QMS-07,Diagnosed unit has no QMS record,Medium,QMS,Quality engineer,RT102111,C268790038,Failure code No fault found,Open the missing QMS record
+QMS-07,Diagnosed unit has no QMS record,Medium,QMS,Quality engineer,RT102330,C268888463,Failure code PSU failure,Open the missing QMS record
+QMS-07,Diagnosed unit has no QMS record,Medium,QMS,Quality engineer,RT100277,C268967037,Failure code BMC unresponsive,Open the missing QMS record
+QMS-07,Diagnosed unit has no QMS record,Medium,QMS,Quality engineer,RT102216,C269072617,Failure code Memory error,Open the missing QMS record
+QMS-07,Diagnosed unit has no QMS record,Medium,QMS,Quality engineer,RT102389,C269685548,Failure code No fault found,Open the missing QMS record
+QMS-07,Diagnosed unit has no QMS record,Medium,QMS,Quality engineer,RT101612,C269819784,Failure code No fault found,Open the missing QMS record
+QMS-07,Diagnosed unit has no QMS record,Medium,QMS,Quality engineer,RT101458,C269856672,Failure code NIC link down,Open the missing QMS record
+QMS-07,Diagnosed unit has no QMS record,Medium,QMS,Quality engineer,RT101429,G260126795,Failure code GPU fault,Open the missing QMS record
+QMS-07,Diagnosed unit has no QMS record,Medium,QMS,Quality engineer,RT100611,G260236093,Failure code Drive failure,Open the missing QMS record
+QMS-07,Diagnosed unit has no QMS record,Medium,QMS,Quality engineer,RT100841,G260298113,Failure code Fan failure,Open the missing QMS record
+QMS-07,Diagnosed unit has no QMS record,Medium,QMS,Quality engineer,RT103302,G260492877,Failure code PSU failure,Open the missing QMS record
+QMS-07,Diagnosed unit has no QMS record,Medium,QMS,Quality engineer,RT102672,G260577640,Failure code PSU failure,Open the missing QMS record
+QMS-07,Diagnosed unit has no QMS record,Medium,QMS,Quality engineer,RT103729,G260581668,Failure code PSU failure,Open the missing QMS record
+QMS-07,Diagnosed unit has no QMS record,Medium,QMS,Quality engineer,RT101256,G260849160,Failure code NIC link down,Open the missing QMS record
+QMS-07,Diagnosed unit has no QMS record,Medium,QMS,Quality engineer,RT100354,G260894145,Failure code Memory error,Open the missing QMS record
+QMS-07,Diagnosed unit has no QMS record,Medium,QMS,Quality engineer,RT101357,G261404098,Failure code PSU failure,Open the missing QMS record
+QMS-07,Diagnosed unit has no QMS record,Medium,QMS,Quality engineer,RT102280,G261602724,Failure code Cabling issue,Open the missing QMS record
+QMS-07,Diagnosed unit has no QMS record,Medium,QMS,Quality engineer,RT101527,G261615786,Failure code Memory error,Open the missing QMS record
+QMS-07,Diagnosed unit has no QMS record,Medium,QMS,Quality engineer,RT100530,G261951242,Failure code No fault found,Open the missing QMS record
+QMS-07,Diagnosed unit has no QMS record,Medium,QMS,Quality engineer,RT103148,G262088189,Failure code Cabling issue,Open the missing QMS record
+QMS-07,Diagnosed unit has no QMS record,Medium,QMS,Quality engineer,RT100883,G262119799,Failure code Cabling issue,Open the missing QMS record
+QMS-07,Diagnosed unit has no QMS record,Medium,QMS,Quality engineer,RT101139,G262301031,Failure code Fan failure,Open the missing QMS record
+QMS-07,Diagnosed unit has no QMS record,Medium,QMS,Quality engineer,RT102756,G262521592,Failure code GPU fault,Open the missing QMS record
+QMS-07,Diagnosed unit has no QMS record,Medium,QMS,Quality engineer,RT102494,G262740675,Failure code PSU failure,Open the missing QMS record
+QMS-07,Diagnosed unit has no QMS record,Medium,QMS,Quality engineer,RT100666,G262845422,Failure code PSU failure,Open the missing QMS record
+QMS-07,Diagnosed unit has no QMS record,Medium,QMS,Quality engineer,RT103823,G263037995,Failure code BMC unresponsive,Open the missing QMS record
+QMS-07,Diagnosed unit has no QMS record,Medium,QMS,Quality engineer,RT101985,G263318126,Failure code PSU failure,Open the missing QMS record
+QMS-07,Diagnosed unit has no QMS record,Medium,QMS,Quality engineer,RT103050,G263427340,Failure code Memory error,Open the missing QMS record
+QMS-07,Diagnosed unit has no QMS record,Medium,QMS,Quality engineer,RT101938,G263436459,Failure code Drive failure,Open the missing QMS record
+QMS-07,Diagnosed unit has no QMS record,Medium,QMS,Quality engineer,RT101398,G264257125,Failure code No fault found,Open the missing QMS record
+QMS-07,Diagnosed unit has no QMS record,Medium,QMS,Quality engineer,RT104166,G264450785,Failure code GPU fault,Open the missing QMS record
+QMS-07,Diagnosed unit has no QMS record,Medium,QMS,Quality engineer,RT100755,G264522499,Failure code Memory error,Open the missing QMS record
+QMS-07,Diagnosed unit has no QMS record,Medium,QMS,Quality engineer,RT104039,G264627709,Failure code GPU fault,Open the missing QMS record
+QMS-07,Diagnosed unit has no QMS record,Medium,QMS,Quality engineer,RT100014,G264667210,Failure code GPU fault,Open the missing QMS record
+QMS-07,Diagnosed unit has no QMS record,Medium,QMS,Quality engineer,RT103502,G264787484,Failure code GPU fault,Open the missing QMS record
+QMS-07,Diagnosed unit has no QMS record,Medium,QMS,Quality engineer,RT100276,G264826298,Failure code Cabling issue,Open the missing QMS record
+QMS-07,Diagnosed unit has no QMS record,Medium,QMS,Quality engineer,RT102124,G265012331,Failure code BMC unresponsive,Open the missing QMS record
+QMS-07,Diagnosed unit has no QMS record,Medium,QMS,Quality engineer,RT103477,G265201954,Failure code No fault found,Open the missing QMS record
+QMS-07,Diagnosed unit has no QMS record,Medium,QMS,Quality engineer,RT104180,G265270159,Failure code GPU fault,Open the missing QMS record
+QMS-07,Diagnosed unit has no QMS record,Medium,QMS,Quality engineer,RT102691,G265317915,Failure code Fan failure,Open the missing QMS record
+QMS-07,Diagnosed unit has no QMS record,Medium,QMS,Quality engineer,RT104223,G265556218,Failure code No fault found,Open the missing QMS record
+QMS-07,Diagnosed unit has no QMS record,Medium,QMS,Quality engineer,RT101952,G266144032,Failure code No fault found,Open the missing QMS record
+QMS-07,Diagnosed unit has no QMS record,Medium,QMS,Quality engineer,RT102281,G266208637,Failure code Memory error,Open the missing QMS record
+QMS-07,Diagnosed unit has no QMS record,Medium,QMS,Quality engineer,RT103934,G266243302,Failure code GPU fault,Open the missing QMS record
+QMS-07,Diagnosed unit has no QMS record,Medium,QMS,Quality engineer,RT102607,G266361719,Failure code Fan failure,Open the missing QMS record
+QMS-07,Diagnosed unit has no QMS record,Medium,QMS,Quality engineer,RT100689,G266368984,Failure code BMC unresponsive,Open the missing QMS record
+QMS-07,Diagnosed unit has no QMS record,Medium,QMS,Quality engineer,RT102245,G266460117,Failure code NIC link down,Open the missing QMS record
+QMS-07,Diagnosed unit has no QMS record,Medium,QMS,Quality engineer,RT101302,G266590040,Failure code NIC link down,Open the missing QMS record
+QMS-07,Diagnosed unit has no QMS record,Medium,QMS,Quality engineer,RT102886,G266830766,Failure code PSU failure,Open the missing QMS record
+QMS-07,Diagnosed unit has no QMS record,Medium,QMS,Quality engineer,RT103449,G267075125,Failure code GPU fault,Open the missing QMS record
+QMS-07,Diagnosed unit has no QMS record,Medium,QMS,Quality engineer,RT100887,G267075396,Failure code No fault found,Open the missing QMS record
+QMS-07,Diagnosed unit has no QMS record,Medium,QMS,Quality engineer,RT103042,G267141016,Failure code Drive failure,Open the missing QMS record
+QMS-07,Diagnosed unit has no QMS record,Medium,QMS,Quality engineer,RT103853,G267631229,Failure code GPU fault,Open the missing QMS record
+QMS-07,Diagnosed unit has no QMS record,Medium,QMS,Quality engineer,RT100479,G267985258,Failure code PSU failure,Open the missing QMS record
+QMS-07,Diagnosed unit has no QMS record,Medium,QMS,Quality engineer,RT100971,G268037675,Failure code PSU failure,Open the missing QMS record
+QMS-07,Diagnosed unit has no QMS record,Medium,QMS,Quality engineer,RT102315,G268293911,Failure code Memory error,Open the missing QMS record
+QMS-07,Diagnosed unit has no QMS record,Medium,QMS,Quality engineer,RT103161,G268479904,Failure code GPU fault,Open the missing QMS record
+QMS-07,Diagnosed unit has no QMS record,Medium,QMS,Quality engineer,RT100915,G268505013,Failure code PSU failure,Open the missing QMS record
+QMS-07,Diagnosed unit has no QMS record,Medium,QMS,Quality engineer,RT100287,G268533694,Failure code PSU failure,Open the missing QMS record
+QMS-07,Diagnosed unit has no QMS record,Medium,QMS,Quality engineer,RT100239,G269025333,Failure code GPU fault,Open the missing QMS record
+QMS-07,Diagnosed unit has no QMS record,Medium,QMS,Quality engineer,RT103243,G269317022,Failure code PSU failure,Open the missing QMS record
+QMS-07,Diagnosed unit has no QMS record,Medium,QMS,Quality engineer,RT103259,G269463154,Failure code PSU failure,Open the missing QMS record
+QMS-07,Diagnosed unit has no QMS record,Medium,QMS,Quality engineer,RT103850,G269572550,Failure code Fan failure,Open the missing QMS record
+QMS-07,Diagnosed unit has no QMS record,Medium,QMS,Quality engineer,RT101626,G269591705,Failure code GPU fault,Open the missing QMS record
+QMS-07,Diagnosed unit has no QMS record,Medium,QMS,Quality engineer,RT103595,G269619152,Failure code Memory error,Open the missing QMS record
+QMS-07,Diagnosed unit has no QMS record,Medium,QMS,Quality engineer,RT101747,G269710437,Failure code PSU failure,Open the missing QMS record
+QMS-07,Diagnosed unit has no QMS record,Medium,QMS,Quality engineer,RT101928,G269802446,Failure code GPU fault,Open the missing QMS record
+QMS-07,Diagnosed unit has no QMS record,Medium,QMS,Quality engineer,RT101195,G269822306,Failure code PSU failure,Open the missing QMS record
+QMS-07,Diagnosed unit has no QMS record,Medium,QMS,Quality engineer,RT100751,G269876474,Failure code No fault found,Open the missing QMS record
+QMS-07,Diagnosed unit has no QMS record,Medium,QMS,Quality engineer,RT101348,G269988725,Failure code NIC link down,Open the missing QMS record
+QMS-07,Diagnosed unit has no QMS record,Medium,QMS,Quality engineer,RT100197,R260446490,Failure code Cabling issue,Open the missing QMS record
+QMS-07,Diagnosed unit has no QMS record,Medium,QMS,Quality engineer,RT102818,R260627045,Failure code PSU failure,Open the missing QMS record
+QMS-07,Diagnosed unit has no QMS record,Medium,QMS,Quality engineer,RT103702,R260732450,Failure code Cabling issue,Open the missing QMS record
+QMS-07,Diagnosed unit has no QMS record,Medium,QMS,Quality engineer,RT100418,R261439086,Failure code No fault found,Open the missing QMS record
+QMS-07,Diagnosed unit has no QMS record,Medium,QMS,Quality engineer,RT103381,R261920587,Failure code PSU failure,Open the missing QMS record
+QMS-07,Diagnosed unit has no QMS record,Medium,QMS,Quality engineer,RT103791,R262526941,Failure code Cabling issue,Open the missing QMS record
+QMS-07,Diagnosed unit has no QMS record,Medium,QMS,Quality engineer,RT101699,R262786165,Failure code Cabling issue,Open the missing QMS record
+QMS-07,Diagnosed unit has no QMS record,Medium,QMS,Quality engineer,RT102904,R263230018,Failure code PSU failure,Open the missing QMS record
+QMS-07,Diagnosed unit has no QMS record,Medium,QMS,Quality engineer,RT103612,R263968866,Failure code Cabling issue,Open the missing QMS record
+QMS-07,Diagnosed unit has no QMS record,Medium,QMS,Quality engineer,RT101671,R264244371,Failure code Fan failure,Open the missing QMS record
+QMS-07,Diagnosed unit has no QMS record,Medium,QMS,Quality engineer,RT101118,R265057246,Failure code No fault found,Open the missing QMS record
+QMS-07,Diagnosed unit has no QMS record,Medium,QMS,Quality engineer,RT102536,R265216731,Failure code Cabling issue,Open the missing QMS record
+QMS-07,Diagnosed unit has no QMS record,Medium,QMS,Quality engineer,RT102196,R266406365,Failure code PSU failure,Open the missing QMS record
+QMS-07,Diagnosed unit has no QMS record,Medium,QMS,Quality engineer,RT103749,R266969984,Failure code BMC unresponsive,Open the missing QMS record
+QMS-07,Diagnosed unit has no QMS record,Medium,QMS,Quality engineer,RT102491,R267684842,Failure code Cabling issue,Open the missing QMS record
+QMS-07,Diagnosed unit has no QMS record,Medium,QMS,Quality engineer,RT101383,R267737002,Failure code Fan failure,Open the missing QMS record
+QMS-07,Diagnosed unit has no QMS record,Medium,QMS,Quality engineer,RT103508,R267775090,Failure code PSU failure,Open the missing QMS record
+QMS-07,Diagnosed unit has no QMS record,Medium,QMS,Quality engineer,RT101337,R269189097,Failure code No fault found,Open the missing QMS record
+QMS-07,Diagnosed unit has no QMS record,Medium,QMS,Quality engineer,RT100336,R269845686,Failure code No fault found,Open the missing QMS record
+QMS-07,Diagnosed unit has no QMS record,Medium,QMS,Quality engineer,RT100885,S260280207,Failure code PSU failure,Open the missing QMS record
+QMS-07,Diagnosed unit has no QMS record,Medium,QMS,Quality engineer,RT102436,S261555126,Failure code NIC link down,Open the missing QMS record
+QMS-07,Diagnosed unit has no QMS record,Medium,QMS,Quality engineer,RT103858,S261624908,Failure code PSU failure,Open the missing QMS record
+QMS-07,Diagnosed unit has no QMS record,Medium,QMS,Quality engineer,RT103475,S262015195,Failure code Cabling issue,Open the missing QMS record
+QMS-07,Diagnosed unit has no QMS record,Medium,QMS,Quality engineer,RT100347,S262068135,Failure code PSU failure,Open the missing QMS record
+QMS-07,Diagnosed unit has no QMS record,Medium,QMS,Quality engineer,RT100298,S262536645,Failure code Drive failure,Open the missing QMS record
+QMS-07,Diagnosed unit has no QMS record,Medium,QMS,Quality engineer,RT101623,S262633423,Failure code Drive failure,Open the missing QMS record
+QMS-07,Diagnosed unit has no QMS record,Medium,QMS,Quality engineer,RT101776,S262737004,Failure code Drive failure,Open the missing QMS record
+QMS-07,Diagnosed unit has no QMS record,Medium,QMS,Quality engineer,RT103610,S262826063,Failure code No fault found,Open the missing QMS record
+QMS-07,Diagnosed unit has no QMS record,Medium,QMS,Quality engineer,RT100768,S263898894,Failure code No fault found,Open the missing QMS record
+QMS-07,Diagnosed unit has no QMS record,Medium,QMS,Quality engineer,RT104210,S263954307,Failure code Cabling issue,Open the missing QMS record
+QMS-07,Diagnosed unit has no QMS record,Medium,QMS,Quality engineer,RT101320,S264843842,Failure code PSU failure,Open the missing QMS record
+QMS-07,Diagnosed unit has no QMS record,Medium,QMS,Quality engineer,RT101484,S265303450,Failure code PSU failure,Open the missing QMS record
+QMS-07,Diagnosed unit has no QMS record,Medium,QMS,Quality engineer,RT101609,S265369999,Failure code Drive failure,Open the missing QMS record
+QMS-07,Diagnosed unit has no QMS record,Medium,QMS,Quality engineer,RT100439,S265389417,Failure code Drive failure,Open the missing QMS record
+QMS-07,Diagnosed unit has no QMS record,Medium,QMS,Quality engineer,RT103797,S265730455,Failure code PSU failure,Open the missing QMS record
+QMS-07,Diagnosed unit has no QMS record,Medium,QMS,Quality engineer,RT104228,S266573056,Failure code Drive failure,Open the missing QMS record
+QMS-07,Diagnosed unit has no QMS record,Medium,QMS,Quality engineer,RT101281,S266651580,Failure code No fault found,Open the missing QMS record
+QMS-07,Diagnosed unit has no QMS record,Medium,QMS,Quality engineer,RT100798,S267643431,Failure code Drive failure,Open the missing QMS record
+QMS-07,Diagnosed unit has no QMS record,Medium,QMS,Quality engineer,RT100067,S267686474,Failure code BMC unresponsive,Open the missing QMS record
+QMS-07,Diagnosed unit has no QMS record,Medium,QMS,Quality engineer,RT101853,S268454578,Failure code PSU failure,Open the missing QMS record
+QMS-07,Diagnosed unit has no QMS record,Medium,QMS,Quality engineer,RT104160,S268613638,Failure code Drive failure,Open the missing QMS record
+QMS-07,Diagnosed unit has no QMS record,Medium,QMS,Quality engineer,RT103674,S268796903,Failure code Drive failure,Open the missing QMS record
+TRK-01,Tracker row has no serial number,Medium,Parts tracker,Materials planner,Row 6,,"Part MB-X13, requested 2025-11-05",Add the serial to the row
+TRK-01,Tracker row has no serial number,Medium,Parts tracker,Materials planner,Row 22,,"Part NIC-400G, requested 2025-11-07",Add the serial to the row
+TRK-01,Tracker row has no serial number,Medium,Parts tracker,Materials planner,Row 50,,"Part SSD-7T6, requested 2025-11-12",Add the serial to the row
+TRK-01,Tracker row has no serial number,Medium,Parts tracker,Materials planner,Row 53,,"Part MB-X13, requested 2025-11-12",Add the serial to the row
+TRK-01,Tracker row has no serial number,Medium,Parts tracker,Materials planner,Row 63,,"Part PSU-3000W, requested 2025-11-14",Add the serial to the row
+TRK-01,Tracker row has no serial number,Medium,Parts tracker,Materials planner,Row 64,,"Part PSU-3000W, requested 2025-11-14",Add the serial to the row
+TRK-01,Tracker row has no serial number,Medium,Parts tracker,Materials planner,Row 80,,"Part MB-X13, requested 2025-11-16",Add the serial to the row
+TRK-01,Tracker row has no serial number,Medium,Parts tracker,Materials planner,Row 92,,"Part FAN-80, requested 2025-11-19",Add the serial to the row
+TRK-01,Tracker row has no serial number,Medium,Parts tracker,Materials planner,Row 128,,"Part PSU-3000W, requested 2025-11-25",Add the serial to the row
+TRK-01,Tracker row has no serial number,Medium,Parts tracker,Materials planner,Row 184,,"Part SSD-7T6, requested 2025-12-05",Add the serial to the row
+TRK-01,Tracker row has no serial number,Medium,Parts tracker,Materials planner,Row 198,,"Part DIMM-64G, requested 2025-12-07",Add the serial to the row
+TRK-01,Tracker row has no serial number,Medium,Parts tracker,Materials planner,Row 205,,"Part GPU-BRD-H, requested 2025-12-09",Add the serial to the row
+TRK-01,Tracker row has no serial number,Medium,Parts tracker,Materials planner,Row 233,,"Part PSU-3000W, requested 2025-12-13",Add the serial to the row
+TRK-01,Tracker row has no serial number,Medium,Parts tracker,Materials planner,Row 289,,"Part PSU-3000W, requested 2025-12-20",Add the serial to the row
+TRK-01,Tracker row has no serial number,Medium,Parts tracker,Materials planner,Row 343,,"Part MB-X13, requested 2025-12-28",Add the serial to the row
+TRK-01,Tracker row has no serial number,Medium,Parts tracker,Materials planner,Row 348,,"Part DIMM-64G, requested 2025-12-29",Add the serial to the row
+TRK-01,Tracker row has no serial number,Medium,Parts tracker,Materials planner,Row 354,,"Part CBL-KIT, requested 2025-12-31",Add the serial to the row
+TRK-01,Tracker row has no serial number,Medium,Parts tracker,Materials planner,Row 394,,"Part PSU-3000W, requested 2026-01-08",Add the serial to the row
+TRK-01,Tracker row has no serial number,Medium,Parts tracker,Materials planner,Row 397,,"Part MB-X13, requested 2026-01-08",Add the serial to the row
+TRK-01,Tracker row has no serial number,Medium,Parts tracker,Materials planner,Row 411,,"Part PSU-3000W, requested 2026-01-10",Add the serial to the row
+TRK-01,Tracker row has no serial number,Medium,Parts tracker,Materials planner,Row 447,,"Part PSU-3000W, requested 2026-01-16",Add the serial to the row
+TRK-01,Tracker row has no serial number,Medium,Parts tracker,Materials planner,Row 461,,"Part FAN-80, requested 2026-01-19",Add the serial to the row
+TRK-01,Tracker row has no serial number,Medium,Parts tracker,Materials planner,Row 472,,"Part MB-X13, requested 2026-01-21",Add the serial to the row
+TRK-01,Tracker row has no serial number,Medium,Parts tracker,Materials planner,Row 502,,"Part DIMM-64G, requested 2026-01-24",Add the serial to the row
+TRK-01,Tracker row has no serial number,Medium,Parts tracker,Materials planner,Row 505,,"Part GPU-BRD-H, requested 2026-01-25",Add the serial to the row
+TRK-01,Tracker row has no serial number,Medium,Parts tracker,Materials planner,Row 539,,"Part SSD-7T6, requested 2026-01-30",Add the serial to the row
+TRK-01,Tracker row has no serial number,Medium,Parts tracker,Materials planner,Row 570,,"Part SSD-7T6, requested 2026-02-05",Add the serial to the row
+TRK-01,Tracker row has no serial number,Medium,Parts tracker,Materials planner,Row 576,,"Part GPU-BRD-H, requested 2026-02-06",Add the serial to the row
+TRK-01,Tracker row has no serial number,Medium,Parts tracker,Materials planner,Row 621,,"Part GPU-BRD-H, requested 2026-02-14",Add the serial to the row
+TRK-01,Tracker row has no serial number,Medium,Parts tracker,Materials planner,Row 655,,"Part PSU-3000W, requested 2026-02-18",Add the serial to the row
+TRK-01,Tracker row has no serial number,Medium,Parts tracker,Materials planner,Row 664,,"Part MB-X13, requested 2026-02-19",Add the serial to the row
+TRK-01,Tracker row has no serial number,Medium,Parts tracker,Materials planner,Row 688,,"Part MB-X13, requested 2026-02-21",Add the serial to the row
+TRK-01,Tracker row has no serial number,Medium,Parts tracker,Materials planner,Row 689,,"Part MB-X13, requested 2026-02-21",Add the serial to the row
+TRK-01,Tracker row has no serial number,Medium,Parts tracker,Materials planner,Row 707,,"Part DIMM-64G, requested 2026-02-25",Add the serial to the row
+TRK-01,Tracker row has no serial number,Medium,Parts tracker,Materials planner,Row 744,,"Part PSU-3000W, requested 2026-02-28",Add the serial to the row
+TRK-01,Tracker row has no serial number,Medium,Parts tracker,Materials planner,Row 758,,"Part SSD-7T6, requested 2026-03-02",Add the serial to the row
+TRK-01,Tracker row has no serial number,Medium,Parts tracker,Materials planner,Row 759,,"Part SSD-7T6, requested 2026-03-02",Add the serial to the row
+TRK-01,Tracker row has no serial number,Medium,Parts tracker,Materials planner,Row 767,,"Part SSD-7T6, requested 2026-03-03",Add the serial to the row
+TRK-01,Tracker row has no serial number,Medium,Parts tracker,Materials planner,Row 796,,"Part DIMM-64G, requested 2026-03-07",Add the serial to the row
+TRK-01,Tracker row has no serial number,Medium,Parts tracker,Materials planner,Row 839,,"Part SSD-7T6, requested 2026-03-15",Add the serial to the row
+TRK-01,Tracker row has no serial number,Medium,Parts tracker,Materials planner,Row 882,,"Part DIMM-64G, requested 2026-03-21",Add the serial to the row
+TRK-01,Tracker row has no serial number,Medium,Parts tracker,Materials planner,Row 886,,"Part DIMM-64G, requested 2026-03-21",Add the serial to the row
+TRK-01,Tracker row has no serial number,Medium,Parts tracker,Materials planner,Row 893,,"Part PSU-3000W, requested 2026-03-22",Add the serial to the row
+TRK-01,Tracker row has no serial number,Medium,Parts tracker,Materials planner,Row 951,,"Part NIC-400G, requested 2026-03-30",Add the serial to the row
+TRK-01,Tracker row has no serial number,Medium,Parts tracker,Materials planner,Row 955,,"Part NIC-400G, requested 2026-03-31",Add the serial to the row
+TRK-01,Tracker row has no serial number,Medium,Parts tracker,Materials planner,Row 999,,"Part PSU-3000W, requested 2026-04-09",Add the serial to the row
+TRK-01,Tracker row has no serial number,Medium,Parts tracker,Materials planner,Row 1017,,"Part MB-X13, requested 2026-04-11",Add the serial to the row
+TRK-01,Tracker row has no serial number,Medium,Parts tracker,Materials planner,Row 1069,,"Part PSU-3000W, requested 2026-04-18",Add the serial to the row
+TRK-01,Tracker row has no serial number,Medium,Parts tracker,Materials planner,Row 1084,,"Part CBL-KIT, requested 2026-04-20",Add the serial to the row
+TRK-01,Tracker row has no serial number,Medium,Parts tracker,Materials planner,Row 1122,,"Part PSU-3000W, requested 2026-04-26",Add the serial to the row
+TRK-01,Tracker row has no serial number,Medium,Parts tracker,Materials planner,Row 1138,,"Part PSU-3000W, requested 2026-04-29",Add the serial to the row
+TRK-01,Tracker row has no serial number,Medium,Parts tracker,Materials planner,Row 1168,,"Part DIMM-64G, requested 2026-05-03",Add the serial to the row
+TRK-01,Tracker row has no serial number,Medium,Parts tracker,Materials planner,Row 1170,,"Part SSD-7T6, requested 2026-05-03",Add the serial to the row
+TRK-01,Tracker row has no serial number,Medium,Parts tracker,Materials planner,Row 1171,,"Part PSU-3000W, requested 2026-05-03",Add the serial to the row
+TRK-01,Tracker row has no serial number,Medium,Parts tracker,Materials planner,Row 1184,,"Part FAN-80, requested 2026-05-07",Add the serial to the row
+TRK-01,Tracker row has no serial number,Medium,Parts tracker,Materials planner,Row 1214,,"Part NIC-400G, requested 2026-05-10",Add the serial to the row
+TRK-01,Tracker row has no serial number,Medium,Parts tracker,Materials planner,Row 1246,,"Part PSU-3000W, requested 2026-05-15",Add the serial to the row
+TRK-01,Tracker row has no serial number,Medium,Parts tracker,Materials planner,Row 1311,,"Part NIC-400G, requested 2026-05-24",Add the serial to the row
+TRK-01,Tracker row has no serial number,Medium,Parts tracker,Materials planner,Row 1313,,"Part DIMM-64G, requested 2026-05-25",Add the serial to the row
+TRK-01,Tracker row has no serial number,Medium,Parts tracker,Materials planner,Row 1318,,"Part DIMM-64G, requested 2026-05-26",Add the serial to the row
+TRK-01,Tracker row has no serial number,Medium,Parts tracker,Materials planner,Row 1437,,"Part CBL-KIT, requested 2026-06-15",Add the serial to the row
+TRK-01,Tracker row has no serial number,Medium,Parts tracker,Materials planner,Row 1503,,"Part GPU-BRD-H, requested 2026-06-25",Add the serial to the row
+TRK-01,Tracker row has no serial number,Medium,Parts tracker,Materials planner,Row 1527,,"Part PSU-3000W, requested 2026-06-28",Add the serial to the row
+TRK-01,Tracker row has no serial number,Medium,Parts tracker,Materials planner,Row 1543,,"Part MB-X13, requested 2026-07-01",Add the serial to the row
+TRK-01,Tracker row has no serial number,Medium,Parts tracker,Materials planner,Row 1547,,"Part PSU-3000W, requested 2026-07-01",Add the serial to the row
+TRK-01,Tracker row has no serial number,Medium,Parts tracker,Materials planner,Row 1591,,"Part NIC-400G, requested 2026-07-07",Add the serial to the row
+TRK-01,Tracker row has no serial number,Medium,Parts tracker,Materials planner,Row 1626,,"Part FAN-80, requested 2026-07-11",Add the serial to the row
+TRK-01,Tracker row has no serial number,Medium,Parts tracker,Materials planner,Row 1664,,"Part PSU-3000W, requested 2026-07-17",Add the serial to the row
+TRK-01,Tracker row has no serial number,Medium,Parts tracker,Materials planner,Row 1700,,"Part PSU-3000W, requested 2026-07-22",Add the serial to the row
+TRK-01,Tracker row has no serial number,Medium,Parts tracker,Materials planner,Row 1716,,"Part PSU-3000W, requested 2026-07-25",Add the serial to the row
+TRK-01,Tracker row has no serial number,Medium,Parts tracker,Materials planner,Row 1731,,"Part GPU-BRD-H, requested 2026-07-26",Add the serial to the row
+TRK-01,Tracker row has no serial number,Medium,Parts tracker,Materials planner,Row 1732,,"Part GPU-BRD-H, requested 2026-07-26",Add the serial to the row
+TRK-01,Tracker row has no serial number,Medium,Parts tracker,Materials planner,Row 1735,,"Part PSU-3000W, requested 2026-07-28",Add the serial to the row
+TRK-01,Tracker row has no serial number,Medium,Parts tracker,Materials planner,Row 1744,,"Part NIC-400G, requested 2026-07-29",Add the serial to the row
+TRK-01,Tracker row has no serial number,Medium,Parts tracker,Materials planner,Row 1783,,"Part SSD-7T6, requested 2026-08-02",Add the serial to the row
+TRK-01,Tracker row has no serial number,Medium,Parts tracker,Materials planner,Row 1822,,"Part PSU-3000W, requested 2026-08-08",Add the serial to the row
+TRK-01,Tracker row has no serial number,Medium,Parts tracker,Materials planner,Row 1836,,"Part DIMM-64G, requested 2026-08-09",Add the serial to the row
+TRK-01,Tracker row has no serial number,Medium,Parts tracker,Materials planner,Row 1843,,"Part NIC-400G, requested 2026-08-10",Add the serial to the row
+TRK-01,Tracker row has no serial number,Medium,Parts tracker,Materials planner,Row 1875,,"Part GPU-BRD-H, requested 2026-08-15",Add the serial to the row
+TRK-01,Tracker row has no serial number,Medium,Parts tracker,Materials planner,Row 1879,,"Part PSU-3000W, requested 2026-08-15",Add the serial to the row
+TRK-01,Tracker row has no serial number,Medium,Parts tracker,Materials planner,Row 1907,,"Part MB-X13, requested 2026-08-18",Add the serial to the row
+TRK-01,Tracker row has no serial number,Medium,Parts tracker,Materials planner,Row 1912,,"Part DIMM-64G, requested 2026-08-19",Add the serial to the row
+TRK-01,Tracker row has no serial number,Medium,Parts tracker,Materials planner,Row 1939,,"Part DIMM-64G, requested 2026-08-22",Add the serial to the row
+TRK-01,Tracker row has no serial number,Medium,Parts tracker,Materials planner,Row 1981,,"Part NIC-400G, requested 2026-08-29",Add the serial to the row
+TRK-01,Tracker row has no serial number,Medium,Parts tracker,Materials planner,Row 1984,,"Part PSU-3000W, requested 2026-08-29",Add the serial to the row
+TRK-01,Tracker row has no serial number,Medium,Parts tracker,Materials planner,Row 1990,,"Part PSU-3000W, requested 2026-08-30",Add the serial to the row
+TRK-01,Tracker row has no serial number,Medium,Parts tracker,Materials planner,Row 2032,,"Part NIC-400G, requested 2026-09-07",Add the serial to the row
+TRK-01,Tracker row has no serial number,Medium,Parts tracker,Materials planner,Row 2057,,"Part FAN-80, requested 2026-09-11",Add the serial to the row
+TRK-01,Tracker row has no serial number,Medium,Parts tracker,Materials planner,Row 2102,,"Part GPU-BRD-H, requested 2026-09-18",Add the serial to the row
+TRK-01,Tracker row has no serial number,Medium,Parts tracker,Materials planner,Row 2118,,"Part SSD-7T6, requested 2026-09-20",Add the serial to the row
+TRK-01,Tracker row has no serial number,Medium,Parts tracker,Materials planner,Row 2169,,"Part DIMM-64G, requested 2026-09-30",Add the serial to the row
+TRK-01,Tracker row has no serial number,Medium,Parts tracker,Materials planner,Row 2182,,"Part DIMM-64G, requested 2026-10-02",Add the serial to the row
+TRK-01,Tracker row has no serial number,Medium,Parts tracker,Materials planner,Row 2190,,"Part PSU-3000W, requested 2026-10-03",Add the serial to the row
+TRK-01,Tracker row has no serial number,Medium,Parts tracker,Materials planner,Row 2204,,"Part PSU-3000W, requested 2026-10-04",Add the serial to the row
+TRK-01,Tracker row has no serial number,Medium,Parts tracker,Materials planner,Row 2229,,"Part PSU-3000W, requested 2026-10-07",Add the serial to the row
+TRK-01,Tracker row has no serial number,Medium,Parts tracker,Materials planner,Row 2233,,"Part FAN-80, requested 2026-10-08",Add the serial to the row
+TRK-01,Tracker row has no serial number,Medium,Parts tracker,Materials planner,Row 2242,,"Part PSU-3000W, requested 2026-10-09",Add the serial to the row
+TRK-01,Tracker row has no serial number,Medium,Parts tracker,Materials planner,Row 2250,,"Part PSU-3000W, requested 2026-10-09",Add the serial to the row
+TRK-01,Tracker row has no serial number,Medium,Parts tracker,Materials planner,Row 2252,,"Part MB-X13, requested 2026-10-10",Add the serial to the row
+TRK-01,Tracker row has no serial number,Medium,Parts tracker,Materials planner,Row 2295,,"Part FAN-80, requested 2026-10-15",Add the serial to the row
+TRK-01,Tracker row has no serial number,Medium,Parts tracker,Materials planner,Row 2308,,"Part PSU-3000W, requested 2026-10-17",Add the serial to the row
+TRK-01,Tracker row has no serial number,Medium,Parts tracker,Materials planner,Row 2344,,"Part GPU-BRD-H, requested 2026-10-23",Add the serial to the row
+TRK-01,Tracker row has no serial number,Medium,Parts tracker,Materials planner,Row 2421,,"Part NIC-400G, requested 2026-10-31",Add the serial to the row
+TRK-01,Tracker row has no serial number,Medium,Parts tracker,Materials planner,Row 2558,,"Part CBL-KIT, requested 2026-11-15",Add the serial to the row
+TRK-01,Tracker row has no serial number,Medium,Parts tracker,Materials planner,Row 2579,,"Part FAN-80, requested 2026-11-19",Add the serial to the row
+TRK-01,Tracker row has no serial number,Medium,Parts tracker,Materials planner,Row 2581,,"Part DIMM-64G, requested 2026-11-19",Add the serial to the row
+TRK-02,Tracker row matches no repair ticket,Medium,Parts tracker,Materials planner,Row 44,G264399908,SN as entered: G264399908,Check the serial for a typo
+TRK-02,Tracker row matches no repair ticket,Medium,Parts tracker,Materials planner,Row 82,G267828108,SN as entered: G267828108,Check the serial for a typo
+TRK-02,Tracker row matches no repair ticket,Medium,Parts tracker,Materials planner,Row 102,S267779880,SN as entered: S267779880,Check the serial for a typo
+TRK-02,Tracker row matches no repair ticket,Medium,Parts tracker,Materials planner,Row 133,C263825927,SN as entered: C263825927,Check the serial for a typo
+TRK-02,Tracker row matches no repair ticket,Medium,Parts tracker,Materials planner,Row 552,S266132859,SN as entered: S266132859,Check the serial for a typo
+TRK-02,Tracker row matches no repair ticket,Medium,Parts tracker,Materials planner,Row 609,C262128233,SN as entered: C262128233,Check the serial for a typo
+TRK-02,Tracker row matches no repair ticket,Medium,Parts tracker,Materials planner,Row 653,R268517636,SN as entered: R268517636,Check the serial for a typo
+TRK-02,Tracker row matches no repair ticket,Medium,Parts tracker,Materials planner,Row 746,C264423364,SN as entered: C264423364,Check the serial for a typo
+TRK-02,Tracker row matches no repair ticket,Medium,Parts tracker,Materials planner,Row 750,R262293382,SN as entered: R262293382,Check the serial for a typo
+TRK-02,Tracker row matches no repair ticket,Medium,Parts tracker,Materials planner,Row 996,G260048699,SN as entered: G260048699,Check the serial for a typo
+TRK-02,Tracker row matches no repair ticket,Medium,Parts tracker,Materials planner,Row 1001,C262911043,SN as entered: C262911043,Check the serial for a typo
+TRK-02,Tracker row matches no repair ticket,Medium,Parts tracker,Materials planner,Row 1155,G261161922,SN as entered: G261161922,Check the serial for a typo
+TRK-02,Tracker row matches no repair ticket,Medium,Parts tracker,Materials planner,Row 1232,S264578454,SN as entered: S264578454,Check the serial for a typo
+TRK-02,Tracker row matches no repair ticket,Medium,Parts tracker,Materials planner,Row 1249,G264976595,SN as entered: G264976595,Check the serial for a typo
+TRK-02,Tracker row matches no repair ticket,Medium,Parts tracker,Materials planner,Row 1325,S268033468,SN as entered: S268033468,Check the serial for a typo
+TRK-02,Tracker row matches no repair ticket,Medium,Parts tracker,Materials planner,Row 1478,C260907918,SN as entered: C260907918,Check the serial for a typo
+TRK-02,Tracker row matches no repair ticket,Medium,Parts tracker,Materials planner,Row 1525,C268787110,SN as entered: C268787110,Check the serial for a typo
+TRK-02,Tracker row matches no repair ticket,Medium,Parts tracker,Materials planner,Row 1537,G266822310,SN as entered: G266822310,Check the serial for a typo
+TRK-02,Tracker row matches no repair ticket,Medium,Parts tracker,Materials planner,Row 1600,S265515483,SN as entered: S265515483,Check the serial for a typo
+TRK-02,Tracker row matches no repair ticket,Medium,Parts tracker,Materials planner,Row 1883,S265997850,SN as entered: S265997850,Check the serial for a typo
+TRK-02,Tracker row matches no repair ticket,Medium,Parts tracker,Materials planner,Row 2160,G269430411,SN as entered: G269430411,Check the serial for a typo
+TRK-02,Tracker row matches no repair ticket,Medium,Parts tracker,Materials planner,Row 2206,G260007230,SN as entered: G260007230,Check the serial for a typo
+TRK-02,Tracker row matches no repair ticket,Medium,Parts tracker,Materials planner,Row 2253,S266888510,SN as entered: S266888510,Check the serial for a typo
+TRK-02,Tracker row matches no repair ticket,Medium,Parts tracker,Materials planner,Row 2362,C264278648,SN as entered: C264278648,Check the serial for a typo
+TRK-02,Tracker row matches no repair ticket,Medium,Parts tracker,Materials planner,Row 2590,S262164358,SN as entered: S262164358,Check the serial for a typo
+TRK-03,Duplicate tracker row,Low,Parts tracker,Materials planner,Row 1732,,Copy of an earlier row,Delete the copied row
+TRK-03,Duplicate tracker row,Low,Parts tracker,Materials planner,Row 689,,Copy of an earlier row,Delete the copied row
+TRK-03,Duplicate tracker row,Low,Parts tracker,Materials planner,Row 759,,Copy of an earlier row,Delete the copied row
+TRK-03,Duplicate tracker row,Low,Parts tracker,Materials planner,Row 149,C260292478,Copy of an earlier row,Delete the copied row
+TRK-03,Duplicate tracker row,Low,Parts tracker,Materials planner,Row 1364,C260632280,Copy of an earlier row,Delete the copied row
+TRK-03,Duplicate tracker row,Low,Parts tracker,Materials planner,Row 1551,C261235480,Copy of an earlier row,Delete the copied row
+TRK-03,Duplicate tracker row,Low,Parts tracker,Materials planner,Row 874,C261334958,Copy of an earlier row,Delete the copied row
+TRK-03,Duplicate tracker row,Low,Parts tracker,Materials planner,Row 838,C262222911,Copy of an earlier row,Delete the copied row
+TRK-03,Duplicate tracker row,Low,Parts tracker,Materials planner,Row 602,C262453562,Copy of an earlier row,Delete the copied row
+TRK-03,Duplicate tracker row,Low,Parts tracker,Materials planner,Row 2329,C262463737,Copy of an earlier row,Delete the copied row
+TRK-03,Duplicate tracker row,Low,Parts tracker,Materials planner,Row 16,C262765483,Copy of an earlier row,Delete the copied row
+TRK-03,Duplicate tracker row,Low,Parts tracker,Materials planner,Row 1076,C263086153,Copy of an earlier row,Delete the copied row
+TRK-03,Duplicate tracker row,Low,Parts tracker,Materials planner,Row 617,C263302488,Copy of an earlier row,Delete the copied row
+TRK-03,Duplicate tracker row,Low,Parts tracker,Materials planner,Row 1894,C263333623,Copy of an earlier row,Delete the copied row
+TRK-03,Duplicate tracker row,Low,Parts tracker,Materials planner,Row 1352,C263391316,Copy of an earlier row,Delete the copied row
+TRK-03,Duplicate tracker row,Low,Parts tracker,Materials planner,Row 1442,C264600579,Copy of an earlier row,Delete the copied row
+TRK-03,Duplicate tracker row,Low,Parts tracker,Materials planner,Row 2192,C264639216,Copy of an earlier row,Delete the copied row
+TRK-03,Duplicate tracker row,Low,Parts tracker,Materials planner,Row 1391,C265331976,Copy of an earlier row,Delete the copied row
+TRK-03,Duplicate tracker row,Low,Parts tracker,Materials planner,Row 1345,C265677707,Copy of an earlier row,Delete the copied row
+TRK-03,Duplicate tracker row,Low,Parts tracker,Materials planner,Row 1289,C266235665,Copy of an earlier row,Delete the copied row
+TRK-03,Duplicate tracker row,Low,Parts tracker,Materials planner,Row 1236,C266659132,Copy of an earlier row,Delete the copied row
+TRK-03,Duplicate tracker row,Low,Parts tracker,Materials planner,Row 2457,C266748429,Copy of an earlier row,Delete the copied row
+TRK-03,Duplicate tracker row,Low,Parts tracker,Materials planner,Row 1465,C267128717,Copy of an earlier row,Delete the copied row
+TRK-03,Duplicate tracker row,Low,Parts tracker,Materials planner,Row 1177,C267607240,Copy of an earlier row,Delete the copied row
+TRK-03,Duplicate tracker row,Low,Parts tracker,Materials planner,Row 122,C269173376,Copy of an earlier row,Delete the copied row
+TRK-03,Duplicate tracker row,Low,Parts tracker,Materials planner,Row 292,C269293395,Copy of an earlier row,Delete the copied row
+TRK-03,Duplicate tracker row,Low,Parts tracker,Materials planner,Row 931,C269510448,Copy of an earlier row,Delete the copied row
+TRK-03,Duplicate tracker row,Low,Parts tracker,Materials planner,Row 1830,C269728080,Copy of an earlier row,Delete the copied row
+TRK-03,Duplicate tracker row,Low,Parts tracker,Materials planner,Row 928,C269858532,Copy of an earlier row,Delete the copied row
+TRK-03,Duplicate tracker row,Low,Parts tracker,Materials planner,Row 1212,G260199036,Copy of an earlier row,Delete the copied row
+TRK-03,Duplicate tracker row,Low,Parts tracker,Materials planner,Row 1790,G260261271,Copy of an earlier row,Delete the copied row
+TRK-03,Duplicate tracker row,Low,Parts tracker,Materials planner,Row 2095,G260833663,Copy of an earlier row,Delete the copied row
+TRK-03,Duplicate tracker row,Low,Parts tracker,Materials planner,Row 1683,G260914702,Copy of an earlier row,Delete the copied row
+TRK-03,Duplicate tracker row,Low,Parts tracker,Materials planner,Row 1434,G261026436,Copy of an earlier row,Delete the copied row
+TRK-03,Duplicate tracker row,Low,Parts tracker,Materials planner,Row 711,G261148346,Copy of an earlier row,Delete the copied row
+TRK-03,Duplicate tracker row,Low,Parts tracker,Materials planner,Row 897,G261615786,Copy of an earlier row,Delete the copied row
+TRK-03,Duplicate tracker row,Low,Parts tracker,Materials planner,Row 467,G261806390,Copy of an earlier row,Delete the copied row
+TRK-03,Duplicate tracker row,Low,Parts tracker,Materials planner,Row 748,G262426740,Copy of an earlier row,Delete the copied row
+TRK-03,Duplicate tracker row,Low,Parts tracker,Materials planner,Row 668,G262551865,Copy of an earlier row,Delete the copied row
+TRK-03,Duplicate tracker row,Low,Parts tracker,Materials planner,Row 1553,G263041349,Copy of an earlier row,Delete the copied row
+TRK-03,Duplicate tracker row,Low,Parts tracker,Materials planner,Row 725,G263206730,Copy of an earlier row,Delete the copied row
+TRK-03,Duplicate tracker row,Low,Parts tracker,Materials planner,Row 1668,G263942105,Copy of an earlier row,Delete the copied row
+TRK-03,Duplicate tracker row,Low,Parts tracker,Materials planner,Row 1447,G265130632,Copy of an earlier row,Delete the copied row
+TRK-03,Duplicate tracker row,Low,Parts tracker,Materials planner,Row 106,G265412599,Copy of an earlier row,Delete the copied row
+TRK-03,Duplicate tracker row,Low,Parts tracker,Materials planner,Row 964,G265748207,Copy of an earlier row,Delete the copied row
+TRK-03,Duplicate tracker row,Low,Parts tracker,Materials planner,Row 2264,G265906340,Copy of an earlier row,Delete the copied row
+TRK-03,Duplicate tracker row,Low,Parts tracker,Materials planner,Row 2214,G266703648,Copy of an earlier row,Delete the copied row
+TRK-03,Duplicate tracker row,Low,Parts tracker,Materials planner,Row 1676,G267035872,Copy of an earlier row,Delete the copied row
+TRK-03,Duplicate tracker row,Low,Parts tracker,Materials planner,Row 1027,G267037366,Copy of an earlier row,Delete the copied row
+TRK-03,Duplicate tracker row,Low,Parts tracker,Materials planner,Row 946,G267456707,Copy of an earlier row,Delete the copied row
+TRK-03,Duplicate tracker row,Low,Parts tracker,Materials planner,Row 650,G267508363,Copy of an earlier row,Delete the copied row
+TRK-03,Duplicate tracker row,Low,Parts tracker,Materials planner,Row 1307,G268262456,Copy of an earlier row,Delete the copied row
+TRK-03,Duplicate tracker row,Low,Parts tracker,Materials planner,Row 1016,G269209436,Copy of an earlier row,Delete the copied row
+TRK-03,Duplicate tracker row,Low,Parts tracker,Materials planner,Row 2216,G269421814,Copy of an earlier row,Delete the copied row
+TRK-03,Duplicate tracker row,Low,Parts tracker,Materials planner,Row 2560,G269544086,Copy of an earlier row,Delete the copied row
+TRK-03,Duplicate tracker row,Low,Parts tracker,Materials planner,Row 2348,G269610644,Copy of an earlier row,Delete the copied row
+TRK-03,Duplicate tracker row,Low,Parts tracker,Materials planner,Row 2051,G269779542,Copy of an earlier row,Delete the copied row
+TRK-03,Duplicate tracker row,Low,Parts tracker,Materials planner,Row 680,G269822306,Copy of an earlier row,Delete the copied row
+TRK-03,Duplicate tracker row,Low,Parts tracker,Materials planner,Row 131,R261415958,Copy of an earlier row,Delete the copied row
+TRK-03,Duplicate tracker row,Low,Parts tracker,Materials planner,Row 2301,R264961760,Copy of an earlier row,Delete the copied row
+TRK-03,Duplicate tracker row,Low,Parts tracker,Materials planner,Row 1042,R269215327,Copy of an earlier row,Delete the copied row
+TRK-03,Duplicate tracker row,Low,Parts tracker,Materials planner,Row 2391,S261065679,Copy of an earlier row,Delete the copied row
+TRK-03,Duplicate tracker row,Low,Parts tracker,Materials planner,Row 304,S261936320,Copy of an earlier row,Delete the copied row
+TRK-03,Duplicate tracker row,Low,Parts tracker,Materials planner,Row 169,S262536645,Copy of an earlier row,Delete the copied row
+TRK-03,Duplicate tracker row,Low,Parts tracker,Materials planner,Row 2011,S262565483,Copy of an earlier row,Delete the copied row
+TRK-03,Duplicate tracker row,Low,Parts tracker,Materials planner,Row 1132,S262866920,Copy of an earlier row,Delete the copied row
+TRK-03,Duplicate tracker row,Low,Parts tracker,Materials planner,Row 771,S263864770,Copy of an earlier row,Delete the copied row
+TRK-03,Duplicate tracker row,Low,Parts tracker,Materials planner,Row 2448,S264716353,Copy of an earlier row,Delete the copied row
+TRK-03,Duplicate tracker row,Low,Parts tracker,Materials planner,Row 1107,S264740019,Copy of an earlier row,Delete the copied row
+TRK-03,Duplicate tracker row,Low,Parts tracker,Materials planner,Row 1786,S265088741,Copy of an earlier row,Delete the copied row
+TRK-03,Duplicate tracker row,Low,Parts tracker,Materials planner,Row 2413,S265684267,Copy of an earlier row,Delete the copied row
+TRK-03,Duplicate tracker row,Low,Parts tracker,Materials planner,Row 1064,S267285936,Copy of an earlier row,Delete the copied row
+TRK-03,Duplicate tracker row,Low,Parts tracker,Materials planner,Row 2497,S268349543,Copy of an earlier row,Delete the copied row
+TRK-03,Duplicate tracker row,Low,Parts tracker,Materials planner,Row 1865,S268400843,Copy of an earlier row,Delete the copied row
+TRK-03,Duplicate tracker row,Low,Parts tracker,Materials planner,Row 949,S268880388,Copy of an earlier row,Delete the copied row
+TRK-03,Duplicate tracker row,Low,Parts tracker,Materials planner,Row 1316,S269816523,Copy of an earlier row,Delete the copied row
+TRK-03,Duplicate tracker row,Low,Parts tracker,Materials planner,Row 402,S269988286,Copy of an earlier row,Delete the copied row
+TRK-04,"Tracker says waiting, but parts arrived 7+ days ago",Medium,Parts tracker,Materials planner,Row 134,G267773431,Repair system shows parts received 2025-11-27,Update the row to Received
+TRK-04,"Tracker says waiting, but parts arrived 7+ days ago",Medium,Parts tracker,Materials planner,Row 157,G269597745,Repair system shows parts received 2025-12-03,Update the row to Received
+TRK-04,"Tracker says waiting, but parts arrived 7+ days ago",Medium,Parts tracker,Materials planner,Row 171,S260032457,Repair system shows parts received 2025-12-06,Update the row to Received
+TRK-04,"Tracker says waiting, but parts arrived 7+ days ago",Medium,Parts tracker,Materials planner,Row 235,G265756340,Repair system shows parts received 2025-12-17,Update the row to Received
+TRK-04,"Tracker says waiting, but parts arrived 7+ days ago",Medium,Parts tracker,Materials planner,Row 253,S262574519,Repair system shows parts received 2025-12-17,Update the row to Received
+TRK-04,"Tracker says waiting, but parts arrived 7+ days ago",Medium,Parts tracker,Materials planner,Row 321,R265125978,Repair system shows parts received 2026-01-01,Update the row to Received
+TRK-04,"Tracker says waiting, but parts arrived 7+ days ago",Medium,Parts tracker,Materials planner,Row 455,G266392503,Repair system shows parts received 2026-01-19,Update the row to Received
+TRK-04,"Tracker says waiting, but parts arrived 7+ days ago",Medium,Parts tracker,Materials planner,Row 870,C269662026,Repair system shows parts received 2026-03-24,Update the row to Received
+TRK-04,"Tracker says waiting, but parts arrived 7+ days ago",Medium,Parts tracker,Materials planner,Row 950,C262557806,Repair system shows parts received 2026-04-07,Update the row to Received
+TRK-04,"Tracker says waiting, but parts arrived 7+ days ago",Medium,Parts tracker,Materials planner,Row 1012,C263848738,Repair system shows parts received 2026-04-19,Update the row to Received
+TRK-04,"Tracker says waiting, but parts arrived 7+ days ago",Medium,Parts tracker,Materials planner,Row 1108,G260642541,Repair system shows parts received 2026-04-27,Update the row to Received
+TRK-04,"Tracker says waiting, but parts arrived 7+ days ago",Medium,Parts tracker,Materials planner,Row 1140,G267033509,Repair system shows parts received 2026-05-02,Update the row to Received
+TRK-04,"Tracker says waiting, but parts arrived 7+ days ago",Medium,Parts tracker,Materials planner,Row 1260,R267670892,Repair system shows parts received 2026-05-21,Update the row to Received
+TRK-04,"Tracker says waiting, but parts arrived 7+ days ago",Medium,Parts tracker,Materials planner,Row 1270,G266686947,Repair system shows parts received 2026-05-21,Update the row to Received
+TRK-04,"Tracker says waiting, but parts arrived 7+ days ago",Medium,Parts tracker,Materials planner,Row 1283,C263086153,Repair system shows parts received 2026-05-25,Update the row to Received
+TRK-04,"Tracker says waiting, but parts arrived 7+ days ago",Medium,Parts tracker,Materials planner,Row 1323,S268146662,Repair system shows parts received 2026-06-07,Update the row to Received
+TRK-04,"Tracker says waiting, but parts arrived 7+ days ago",Medium,Parts tracker,Materials planner,Row 1380,G260663128,Repair system shows parts received 2026-06-18,Update the row to Received
+TRK-04,"Tracker says waiting, but parts arrived 7+ days ago",Medium,Parts tracker,Materials planner,Row 1630,G268514490,Repair system shows parts received 2026-07-14,Update the row to Received
+TRK-04,"Tracker says waiting, but parts arrived 7+ days ago",Medium,Parts tracker,Materials planner,Row 1672,C265855079,Repair system shows parts received 2026-07-23,Update the row to Received
+TRK-04,"Tracker says waiting, but parts arrived 7+ days ago",Medium,Parts tracker,Materials planner,Row 1706,G263577525,Repair system shows parts received 2026-07-27,Update the row to Received
+TRK-04,"Tracker says waiting, but parts arrived 7+ days ago",Medium,Parts tracker,Materials planner,Row 1793,C260427668,Repair system shows parts received 2026-08-07,Update the row to Received
+TRK-04,"Tracker says waiting, but parts arrived 7+ days ago",Medium,Parts tracker,Materials planner,Row 1869,G263427340,Repair system shows parts received 2026-08-21,Update the row to Received
+TRK-04,"Tracker says waiting, but parts arrived 7+ days ago",Medium,Parts tracker,Materials planner,Row 1945,C268955457,Repair system shows parts received 2026-09-12,Update the row to Received
+TRK-04,"Tracker says waiting, but parts arrived 7+ days ago",Medium,Parts tracker,Materials planner,Row 1952,R260279781,Repair system shows parts received 2026-08-28,Update the row to Received
+TRK-04,"Tracker says waiting, but parts arrived 7+ days ago",Medium,Parts tracker,Materials planner,Row 2063,R262925332,Repair system shows parts received 2026-09-22,Update the row to Received
+TRK-04,"Tracker says waiting, but parts arrived 7+ days ago",Medium,Parts tracker,Materials planner,Row 2121,C262132416,Repair system shows parts received 2026-09-25,Update the row to Received
+TRK-04,"Tracker says waiting, but parts arrived 7+ days ago",Medium,Parts tracker,Materials planner,Row 2194,R264060043,Repair system shows parts received 2026-10-23,Update the row to Received
+TRK-04,"Tracker says waiting, but parts arrived 7+ days ago",Medium,Parts tracker,Materials planner,Row 2210,C265819916,Repair system shows parts received 2026-10-28,Update the row to Received
+TRK-04,"Tracker says waiting, but parts arrived 7+ days ago",Medium,Parts tracker,Materials planner,Row 2256,C267595149,Repair system shows parts received 2026-10-14,Update the row to Received
+TRK-04,"Tracker says waiting, but parts arrived 7+ days ago",Medium,Parts tracker,Materials planner,Row 2565,C268007229,Repair system shows parts received 2026-11-18,Update the row to Received
+TRK-05,"Tracker says received, but the unit is still waiting",High,Parts tracker,Materials planner,Row 2397,S260021380,"Tracker received 2026-11-01, repair system still waiting",Confirm where the part is
+TRK-05,"Tracker says received, but the unit is still waiting",High,Parts tracker,Materials planner,Row 2566,G262793833,"Tracker received 2026-11-18, repair system still waiting",Confirm where the part is
+TRK-05,"Tracker says received, but the unit is still waiting",High,Parts tracker,Materials planner,Row 2626,C265528859,"Tracker received 2026-11-29, repair system still waiting",Confirm where the part is
+TRK-05,"Tracker says received, but the unit is still waiting",High,Parts tracker,Materials planner,Row 2634,S264501211,"Tracker received 2026-11-30, repair system still waiting",Confirm where the part is
+TRK-05,"Tracker says received, but the unit is still waiting",High,Parts tracker,Materials planner,Row 2636,C266374957,"Tracker received 2026-11-30, repair system still waiting",Confirm where the part is
+TRK-05,"Tracker says received, but the unit is still waiting",High,Parts tracker,Materials planner,Row 2641,R263152272,"Tracker received 2026-12-01, repair system still waiting",Confirm where the part is
+TRK-05,"Tracker says received, but the unit is still waiting",High,Parts tracker,Materials planner,Row 2644,G266723001,"Tracker received 2026-12-01, repair system still waiting",Confirm where the part is
+TRK-05,"Tracker says received, but the unit is still waiting",High,Parts tracker,Materials planner,Row 2647,G267245643,"Tracker received 2026-12-01, repair system still waiting",Confirm where the part is
+TRK-05,"Tracker says received, but the unit is still waiting",High,Parts tracker,Materials planner,Row 2649,C263558012,"Tracker received 2026-12-02, repair system still waiting",Confirm where the part is
+TRK-05,"Tracker says received, but the unit is still waiting",High,Parts tracker,Materials planner,Row 2654,G268183905,"Tracker received 2026-12-02, repair system still waiting",Confirm where the part is
+TRK-06,Date column holds text that is not a date,Low,Parts tracker,Materials planner,Row 27,R264823034,eta_date='TBD',Enter a real date or leave the cell blank
+TRK-06,Date column holds text that is not a date,Low,Parts tracker,Materials planner,Row 266,G265006482,eta_date='TBD',Enter a real date or leave the cell blank
+TRK-06,Date column holds text that is not a date,Low,Parts tracker,Materials planner,Row 269,G265942726,eta_date='TBD',Enter a real date or leave the cell blank
+TRK-06,Date column holds text that is not a date,Low,Parts tracker,Materials planner,Row 278,C265364879,eta_date='TBD',Enter a real date or leave the cell blank
+TRK-06,Date column holds text that is not a date,Low,Parts tracker,Materials planner,Row 316,C264547023,eta_date='TBD',Enter a real date or leave the cell blank
+TRK-06,Date column holds text that is not a date,Low,Parts tracker,Materials planner,Row 382,C262163556,eta_date='TBD',Enter a real date or leave the cell blank
+TRK-06,Date column holds text that is not a date,Low,Parts tracker,Materials planner,Row 472,,eta_date='TBD',Enter a real date or leave the cell blank
+TRK-06,Date column holds text that is not a date,Low,Parts tracker,Materials planner,Row 936,G268846100,eta_date='TBD',Enter a real date or leave the cell blank
+TRK-06,Date column holds text that is not a date,Low,Parts tracker,Materials planner,Row 1067,C268688852,eta_date='TBD',Enter a real date or leave the cell blank
+TRK-06,Date column holds text that is not a date,Low,Parts tracker,Materials planner,Row 1214,,eta_date='TBD',Enter a real date or leave the cell blank
+TRK-06,Date column holds text that is not a date,Low,Parts tracker,Materials planner,Row 1235,C266659132,eta_date='TBD',Enter a real date or leave the cell blank
+TRK-06,Date column holds text that is not a date,Low,Parts tracker,Materials planner,Row 1236,C266659132,eta_date='TBD',Enter a real date or leave the cell blank
+TRK-06,Date column holds text that is not a date,Low,Parts tracker,Materials planner,Row 1389,G267817615,eta_date='TBD',Enter a real date or leave the cell blank
+TRK-06,Date column holds text that is not a date,Low,Parts tracker,Materials planner,Row 1397,C269736574,eta_date='TBD',Enter a real date or leave the cell blank
+TRK-06,Date column holds text that is not a date,Low,Parts tracker,Materials planner,Row 1495,C269033469,eta_date='TBD',Enter a real date or leave the cell blank
+TRK-06,Date column holds text that is not a date,Low,Parts tracker,Materials planner,Row 1536,G268835315,eta_date='TBD',Enter a real date or leave the cell blank
+TRK-06,Date column holds text that is not a date,Low,Parts tracker,Materials planner,Row 1556,G263467546,eta_date='TBD',Enter a real date or leave the cell blank
+TRK-06,Date column holds text that is not a date,Low,Parts tracker,Materials planner,Row 1600,S265515483,eta_date='TBD',Enter a real date or leave the cell blank
+TRK-06,Date column holds text that is not a date,Low,Parts tracker,Materials planner,Row 1601,C260397807,eta_date='TBD',Enter a real date or leave the cell blank
+TRK-06,Date column holds text that is not a date,Low,Parts tracker,Materials planner,Row 1801,S262946560,eta_date='TBD',Enter a real date or leave the cell blank
+TRK-06,Date column holds text that is not a date,Low,Parts tracker,Materials planner,Row 2053,C264697985,eta_date='TBD',Enter a real date or leave the cell blank
+TRK-06,Date column holds text that is not a date,Low,Parts tracker,Materials planner,Row 2170,C267630329,eta_date='TBD',Enter a real date or leave the cell blank
+TRK-06,Date column holds text that is not a date,Low,Parts tracker,Materials planner,Row 2217,S265277281,eta_date='TBD',Enter a real date or leave the cell blank
+TRK-06,Date column holds text that is not a date,Low,Parts tracker,Materials planner,Row 2372,G268001603,eta_date='TBD',Enter a real date or leave the cell blank
+TRK-06,Date column holds text that is not a date,Low,Parts tracker,Materials planner,Row 2446,R267123267,eta_date='TBD',Enter a real date or leave the cell blank
+TRK-06,Date column holds text that is not a date,Low,Parts tracker,Materials planner,Row 2475,C260159465,eta_date='TBD',Enter a real date or leave the cell blank

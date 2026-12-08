@@ -1,0 +1,10 @@
+failure_code,qms_defect_code,part_no,failure_group
+PSU failure,D-PWR-01,PSU-3000W,Power
+GPU fault,D-GPU-02,GPU-BRD-H,Compute
+Memory error,D-MEM-03,DIMM-64G,Compute
+NIC link down,D-NET-04,NIC-400G,Network
+BMC unresponsive,D-BMC-05,MB-X13,Board
+Fan failure,D-THM-06,FAN-80,Thermal
+Drive failure,D-STO-07,SSD-7T6,Storage
+Cabling issue,D-CBL-08,CBL-KIT,Cabling
+No fault found,D-NFF-00,,No fault found
