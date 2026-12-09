@@ -4,7 +4,7 @@ This is an end-to-end analytics project on a server repair center. Data from thr
 
 > **All data is simulated.** `src/00_generate_data.py` creates it with planted problems: duplicates, missing serial numbers, conflicting statuses and mixed date formats. No real company data is used.
 
-**Tableau dashboard:** _add your Tableau Public link here_
+**Tableau dashboard:** [Server Repair Operations Dashboard](https://public.tableau.com/views/ServerRepairOperationsDashboard/RepairKPIs)
 **Exception report:** [`data/output/exception_report.xlsx`](data/output/exception_report.xlsx)
 **KPI definitions:** [`docs/kpi_definitions.md`](docs/kpi_definitions.md)
 **How the data would be collected:** [`docs/data_collection_plan.md`](docs/data_collection_plan.md)
